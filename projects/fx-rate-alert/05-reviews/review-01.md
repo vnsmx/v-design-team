@@ -56,3 +56,11 @@ Wait for the user's decisions. The Designer and Tester stay on hold.
 
 ## Update 2026-12-17
 The user chose KL Money Changer (https://www.klmoneychanger.com/) as the data source, not Google. **C1 is withdrawn**: Google is no longer used. **C2 is partly met**: the source is chosen, but the meaning of buy/sell and the currencies are still open. A research addendum on the new source is required before G2.
+
+## Addendum 01 review, 2026-12-17 (Design Manager)
+**Reviewed:** 02-research/addendum-01-klmoneychanger.md
+**Decision:** Accepted.
+**Spot-checked against the captures:** 10 USD rows and 9 SGD rows; the EGP 0.0000 row dated "1970-01-01" on the MaxMoney Mid Valley page; the About page's "10 Major Banks … over 50 … Dealers" claim. All match.
+**Strengths:** the buy/sell mapping is settled with evidence (We Buy < We Sell in every row). It found the placeholder trap (D2, critical). It gave alert-scope options without choosing one.
+**Required before G2:** the user answers Q1–Q5 in addendum §8. Contacting the site owner and allowing play.google.com both need the user's go-ahead. Repeated automated captures are **not** authorised.
+**Correction to the manager's earlier chat message:** the site lists 38 currencies (not 39) and the menu lists 16 operators with 36 outlets (not "about 20 operators and 40+ outlets").
