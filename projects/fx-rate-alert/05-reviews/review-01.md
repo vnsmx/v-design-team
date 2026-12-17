@@ -1,0 +1,55 @@
+# Design Manager Review: FX Rate Alert App, Review 01
+
+> Gate: **G1 Research** · Date: 2026-12-17 · Reviewed by: main session (Design Manager). G1 is a manager gate; the independent design-manager agent review is reserved for G3/G4.
+
+## 1. What was reviewed
+| Deliverable | Version | Location |
+|---|---|---|
+| Research report | v1 | 02-research/research-report.md |
+| Source notes | v1 | 02-research/sources/ |
+
+## 2. Decision
+**☑ Approved with conditions**
+
+## 3. Reasoning
+1. It gives a clear, cited verdict on the riskiest assumptions. A1 (Google as a feed) and A2 (Google buy/sell rates) are both false. That changes the project's core and saves the team from designing around a data source that won't work.
+2. It finds that "buying" and "selling" are labelled from the bank's side in some places and the customer's side in others (A3). That is a concrete design risk and leads directly to R3.
+3. The competitor scan covers 9 apps and finds a real gap: alerts on buy/sell rates, in either direction.
+4. Evidence is handled properly. There's an explicit "no real participant data" statement, personas are titled as proto-personas, and the report itself discloses that fetching was limited.
+5. Why it's conditional: all [VERIFIED] items rest on search excerpts, not full page reads, and competitor UI details (how they show data freshness and source) are unconfirmed.
+
+## 4. Success-criteria check
+| Criterion | Status | Evidence |
+|---|---|---|
+| SC3 Data source legally usable and feasible | Partially met: the question is answered, but no source is chosen yet | §3 verdict A1/A2, §11 options |
+| SC1, SC2 | Not applicable at G1 | – |
+
+## 5. Evidence integrity check
+- [x] Every finding is labelled
+- [x] No real-user claims without supplied raw data
+- [x] Simulated / assumed items are not used as validation
+- [~] Sources are cited, but checked only through search excerpts (disclosed)
+
+## 6. Assumptions challenged
+| Claim | Challenge | Required action |
+|---|---|---|
+| The legal and Terms of Service conclusions about Google | Based on excerpts only | Re-read the full ToS, the GOOGLEFINANCE help page and the Finance disclaimer before the data-source decision is final (C1) |
+| Pain-point evidence | Thin, and partly uses crypto-alert apps as stand-ins | Keep at Low/Medium confidence; validate in interviews |
+
+## 7. Required changes
+| # | Type | Change | Owner |
+|---|---|---|---|
+| C1 | Condition | Full read of the 3 Google pages once network access allows | Researcher |
+| C2 | Condition | The user chooses a data source and defines buy/sell before design starts | User |
+
+## 8. Strengths to keep
+Honest labelling, the A3 terminology finding, and recommendations R1–R8 the designer can act on.
+
+## 9. Conditions
+Design may not start until C2 is resolved. The user has also put design on hold.
+
+## 10. Escalations to the user
+Data source (options a–d), what buy/sell means and which provider, currencies and country, personal tool vs product, platform, recruiting real participants, and allowing the Google domains.
+
+## 11. Next step
+Wait for the user's decisions. The Designer and Tester stay on hold.
