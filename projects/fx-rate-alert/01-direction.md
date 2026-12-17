@@ -51,8 +51,13 @@ The user wants an app that watches currency exchange rates and notifies them whe
 | Design | ui-ux-designer | **ON HOLD by user instruction** | – | – | – |
 | Testing | ui-ux-tester | **ON HOLD by user instruction** | – | – | – |
 
+## 8a. User decisions recorded
+| Date | Decision | Effect |
+|---|---|---|
+| 2026-12-17 | **Data source = KL Money Changer (https://www.klmoneychanger.com/). Do not pull from Google**, because Google has no buying or selling rates. | Option (c) from research §11. A1/A2 are closed. G1 condition C1 (re-read the Google pages) is withdrawn as no longer relevant. A new research addendum is needed on this source. |
+
 ## 9. Decisions requiring user approval
-- The data source, if Google turns out not to be viable.
+- ~~The data source~~ decided: KL Money Changer.
 - Platform (iOS/Android) and target currencies.
 - When to start the design phase.
 

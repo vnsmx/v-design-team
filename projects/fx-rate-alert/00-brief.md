@@ -24,7 +24,7 @@ The user themselves, as stated. Wider audience *TBC*.
   - Targets for both **buying** and **selling** rates.
   - Each target can be **above or below** the current rate.
   - Alert the user when the target is reached.
-  - Rate data pulled **from Google directly**.
+  - Rate data from **KL Money Changer (https://www.klmoneychanger.com/)**. Not from Google (user decision 2026-12-17: Google has no buy/sell rates).
 - **Out of scope:** Not stated. Assumed: executing currency trades or transfers inside the app.
 
 ## 6. Success metrics
@@ -33,7 +33,7 @@ The user themselves, as stated. Wider audience *TBC*.
 | *TBC* | – | – |
 
 ## 7. Constraints
-- Data source requested: Google. (The Design Manager has flagged this for the research to check. See 01-direction.md, A1/A2.)
+- Data source: KL Money Changer website. Its terms of use, data format and update frequency are to be checked by research.
 
 ## 8. Design system & guidelines
 - **Design system / Figma library:** none given. The Designer will propose foundations later.

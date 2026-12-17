@@ -53,3 +53,6 @@ Data source (options a–d), what buy/sell means and which provider, currencies 
 
 ## 11. Next step
 Wait for the user's decisions. The Designer and Tester stay on hold.
+
+## Update 2026-12-17
+The user chose KL Money Changer (https://www.klmoneychanger.com/) as the data source, not Google. **C1 is withdrawn**: Google is no longer used. **C2 is partly met**: the source is chosen, but the meaning of buy/sell and the currencies are still open. A research addendum on the new source is required before G2.
