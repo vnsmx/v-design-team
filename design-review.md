@@ -1,0 +1,49 @@
+# Design Manager Review: <Project name>, Review <NN>
+
+> Owner: Design Manager. Saved as `projects/<slug>/05-reviews/review-NN.md` (G4 → `final-approval.md`).
+> Gate: G1 Research / G2 Ready to test / G3 Design review / G4 Final
+> Date: · Reviewed by: design-manager agent (independent) + main session (final call)
+
+## 1. What was reviewed
+| Deliverable | Version | Location |
+|---|---|---|
+| | | |
+
+## 2. Decision
+**☐ Approved · ☐ Approved with conditions · ☐ Revise · ☐ Rejected (rethink)**
+
+## 3. Reasoning *(required)*
+The 3–5 key reasons for this decision, each tied to evidence or to a success criterion.
+1. 
+2. 
+3. 
+
+## 4. Success-criteria check
+| Criterion (from 01-direction) | Met / Partially / Not met | Evidence |
+|---|---|---|
+| SC1 | | |
+
+## 5. Evidence integrity check
+- [ ] Every finding is labelled
+- [ ] No real-user claims without supplied raw data
+- [ ] Simulated / assumed items are not used as validation
+- [ ] Sources are cited and checkable
+Notes:
+
+## 6. Assumptions challenged
+| Assumption / claim | Challenge | Required action |
+|---|---|---|
+
+## 7. Required changes
+| # | Type (Must-fix / Should-fix / Suggestion) | Change | Owner (Researcher / Designer / Tester) | Due by |
+|---|---|---|---|---|
+| M1 | Must-fix | | | |
+
+## 8. Strengths to keep
+
+## 9. Conditions *(if approved with conditions)*
+
+## 10. Escalations to the user
+Decisions that need the user (scope, budget, participants, choosing between directions).
+
+## 11. Next step
