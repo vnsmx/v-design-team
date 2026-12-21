@@ -117,6 +117,7 @@ When working in this workspace, the main session acts as the **Senior Design Man
 
 - A later gate can only open once the earlier gates are passed. If a higher reviewer asks for changes that alter the design, the revised work goes back through G3 first.
 - If the Head of Digital and the CMO disagree, the CMO decides, and the trade-off is recorded in `final-approval.md` and raised with the user.
+- **Previews are not gates.** Before any executive meeting, the Design Manager can run the `cmo` or `head-of-digital` agent in Preview mode to predict that executive's likely comments. Fixes the user chooses to make are logged as `CMO-Pnn` / `HOD-Pnn` in the Revision Log.
 - G0 is light: it checks that the direction serves the brand, the business and the digital strategy before effort is spent. The user can choose to skip it for small projects; record that in `STATUS.md`.
 
 ### Iteration loop (Designer ⇄ Tester)
@@ -148,6 +149,8 @@ projects/<project-slug>/
 ├── 05-reviews/
 │   ├── g0-head-of-digital.md   ← templates/executive-review.md
 │   ├── g0-cmo.md               ← templates/executive-review.md
+│   ├── preview-cmo-01.md       ← templates/executive-preview.md (optional, before a CMO meeting)
+│   ├── preview-hod-01.md       ← templates/executive-preview.md (optional, before a Head of Digital meeting)
 │   ├── review-01.md            ← templates/design-review.md (G1–G3)
 │   ├── g4-head-of-digital-01.md← templates/executive-review.md
 │   └── final-approval.md       ← templates/executive-review.md (G5, CMO)
@@ -204,5 +207,6 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Start a project:** "New project: `<slug>`. Here's the brief: …" (or fill in `templates/project-brief.md`). The Design Manager sets up the folder and writes the direction.
 - **Run a phase:** "Run research", "Start design", "Plan testing". The manager delegates to the right agent.
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
+- **Prepare for an executive meeting:** "Preview the CMO" or "Preview the Head of Digital". The `cmo` or `head-of-digital` agent runs in **Preview mode**: it predicts the comments that executive is likely to make, with how to get ahead of each, and saves `05-reviews/preview-cmo-NN.md` or `preview-hod-NN.md` (`templates/executive-preview.md`). A preview is `[EXPERT]` prediction, never the executive's real words, and passes no gate.
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
