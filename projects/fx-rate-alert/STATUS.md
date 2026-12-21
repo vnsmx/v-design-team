@@ -70,3 +70,4 @@
 | 2026-12-21 | G4: Head of Digital approved with conditions; design concept may go to G5; not launch-ready (A8, A9, real SC1 sessions, legal, engineering) |
 | 2026-12-21 | Pre-G5: HOD-07 privacy notice, HOD-08 config table, HOD-09–11 events, S-06 (Figma fx-rate-alert-v6-G5). Copy/spec changes only, no flow or layout change, so the Design Manager did not re-open G3. Tester recorded round 3 checks (§12.7). G5 opened |
 | 2026-12-21 | G5: CMO approved with conditions. CMO-07 copy fix, CMO-08, R3-a/b done (Figma fx-rate-alert-v7-final). CMO-11 deck guardrails applied by the Design Manager in the showcase deck. Waiting for user sign-off |
+| 2026-12-21 | Showcase outputs: SHOWCASE.md (what each agent did and produced) and the team deck (claude.ai artifact, CMO-11 guardrails applied: concept label, no-real-data line, working-name note, Internal footer, no comparative claims) |
