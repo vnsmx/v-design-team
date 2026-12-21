@@ -97,6 +97,8 @@
 | SC-36 | Bahasa Malaysia strings at 100% / 200% | localisation · edge (long content) | Use in BM | Rates home, Side | Read in BM | No truncation; BM reviewed by native speaker | board 33:2560 (draft BM) | P3 | planned |
 
 **Coverage summary:** 36 scenarios · **12 prototyped** as clickable flows on `05 Test Scenarios` (SC-01–SC-10, SC-12, SC-13; SC-02 partial; SC-05 and SC-13 include one wireframe-level frame) · SC-18 is covered inside SC-01 · **24 expert-tested** (all prototyped ones, plus wireframe/board/spec checks of SC-14, 15, 18, 20, 23, 27, 28, 30, 31, 32, 33, 34) · **0 tested with real participants**.
+
+**Round 2 coverage (2026-12-21, design v3):** 11 scenarios prototyped on v3 frames in the `05 Test Scenarios` "Round 2" section (SC-01, 02, 04, 05, 07, 08, 09, 17, 18 fully; SC-10, SC-21 partly); round-1 flows archived in "Round 1 (archived)". 22 expert-checked in round 2 · 0 real-tested. Per-scenario table: `test-report.md` §12.4.
 **Design gaps found** (frames missing for scenarios; logged for the Designer, not drawn by the Tester): GAP-01 I-sell Target + Preview (SC-02) · GAP-02 Back between create steps in hi-fi (SC-17) · GAP-03 tie alert detail (SC-29) · GAP-04 answer-specific Thanks for "rate was different" / "I didn't go" (SC-05) · GAP-05 alert manage: edit, stop watching, delete + undo (SC-21) · GAP-06 create from "+ New" without a currency (SC-26) · GAP-07 invalid-target error screen (SC-16) · GAP-08 Ended → copy for next trip (SC-22) · GAP-09 Held alert detail (SC-19) · plus SC-11 return-from-Settings state.
 
 ## 5. Tasks & metrics

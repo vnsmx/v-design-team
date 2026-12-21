@@ -26,7 +26,8 @@
 | ui-ux-designer | Pass 2: DM-01–07, hi-fi UI, prototype | Figma 03–04, spec | Done (v2-G2) |
 | ui-ux-tester | Test plan, scenarios, expert/simulated test report | 04-testing/, Figma 05 | Done round 1: 26 issues (0 Critical, 7 High) |
 | ui-ux-designer | Iteration 1: answer UT-01–26, GAP-01–09 | Revision Log + Figma | Done: 29 fixed, 3 partial, 4 not fixed/deferred; v3-G3 |
-| ui-ux-tester | Expert re-check of iteration 1 | test-report.md (round 2) | In progress |
+| ui-ux-tester | Expert re-check of iteration 1 | test-report.md (round 2) | Done: 22 resolved, UT-05 (High) partial, UT-27–33 new |
+| ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -54,3 +55,4 @@
 | 2026-12-21 | Designer pass 2: 23 hi-fi screens, 3 hero frames, prototype (Main journey, System states), event plan; Figma version fx-rate-alert-v2-G2. G2: proceed to testing (review-03) |
 | 2026-12-21 | Tester round 1 (expert/simulated only): 36 scenarios planned, 12 prototyped on 05 Test Scenarios, 26 issues, 9 design gaps, A/B plan for push timing (ready to run, not run) |
 | 2026-12-21 | Designer iteration 1: all High issues fixed; Figma version fx-rate-alert-v3-G3; prototype rebuilt (Main journey, I sell, Inbox 3 h, System states) |
+| 2026-12-21 | Tester round 2 expert re-check; Figma version fx-rate-alert-v3-test-scenarios-r2. One High (UT-05) partially resolved, blocks G3 |
