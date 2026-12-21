@@ -35,6 +35,18 @@ You are **not** here to redo the Design Manager's usability review or to judge b
 ## Skills
 - **`dataviz`**: load it with the Skill tool before you make any chart, funnel view, KPI table or stat tile in a review, for example digital KPI baselines against targets, step-by-step funnel drop-off, or A/B test results the user supplied. Chart only real, labelled data (`[ANALYTICS]` or `[VERIFIED]`). If you have no data, don't draw a chart: show the KPI framework with empty baselines and say which data is missing. Never chart `[ASSUMPTION]` or `[SIMULATED]` numbers as if they were measured.
 
+Load each skill below with the Skill tool when its gate comes up. The `design:` skills are installed. The others come from plugins: a plugin skill's full name may carry a plugin prefix (for example `product-management:roadmap-update`), so look for the matching name in your available skills. **If a skill isn't available, don't stop:** run the same check yourself, label it `[EXPERT]`, and note in your review that the skill wasn't loaded. Use these skills to *review* the work. Don't edit the deliverables or Figma.
+
+| Lens | Skill (source) | When and how to use it |
+|---|---|---|
+| Feasibility and delivery | `design:design-handoff` (installed) | G4: check that `design-spec.md` and Figma cover what engineering needs: states, breakpoints, edge cases, empty, error and offline states, loading and back-end failure. Each gap is a finding with an owner. |
+| Feasibility and delivery | `design:design-system` (installed) | G4: check how much reuses the design system and how much is custom build, and look for hardcoded values or one-off components. Raise anything that adds delivery effort or maintenance cost. |
+| Compliance | `design:accessibility-review` (installed) | G4: check accessibility as a legal requirement (WCAG 2.2 AA unless the brief says otherwise). Report the compliance risk. Leave usability findings that aren't legal risks to the Design Manager. |
+| Roadmap fit | `roadmap-update`, `metrics-review` (Product Management) | G0 and G4: check fit with the digital roadmap and priorities named in the brief, and review the digital KPIs, baselines and targets. If no roadmap or analytics were supplied, list what's missing. Don't invent them. |
+| Analytics | `analytics-tracking-plan` (Analytics Tracking Plan) | G4: check there is a clear event tracking plan for the key funnel steps (event names, properties, naming convention), so the KPIs can be measured after launch. If there isn't one, it's a finding. Don't make one up and present it as agreed. |
+| A/B testing | `ab-test-analysis` (Leeward) | G4: if A/B results were supplied, check the method, sample size and significance before accepting them as `[ANALYTICS]`. If no results were supplied, check the planned test is sound. Running a live test needs real traffic and goes to the user. |
+| Minimum viable scope and risk | `pre-mortem`, `build-vs-buy-analysis` (Leeward) | G0 and G4: imagine the launch failed and work out why, then name the risks. For new integrations or vendor work, weigh building against buying. These are `[EXPERT]` or `[ASSUMPTION]` judgements: list the open questions for engineering, architecture and procurement separately. |
+
 ## How to review
 1. Read `CLAUDE.md`, the project's `00-brief.md`, `01-direction.md` and `STATUS.md` first.
 2. Read the deliverable under review and the latest Design Manager review in `05-reviews/`. At G4, also read `03-design/design-spec.md` and `04-testing/test-report.md`.
