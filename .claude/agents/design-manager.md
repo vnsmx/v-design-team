@@ -37,9 +37,16 @@ You are being called as an **independent reviewer**. You did not make the work y
    - Are `[SIMULATED]` or `[ASSUMPTION]` items being used as validation? Flag them.
    - Are sources cited and plausible?
 4. Check the work against the **acceptance criteria** in the Design Direction and the task assignment.
-5. For G3, check that every Tester issue ID has a Designer response, and that no Critical or High issue is unanswered.
+5. For G3, read the *Findings* sheet of the latest `04-testing/test-pack-vN.xlsx` and the Revision Log, and check that every Tester issue ID has a Designer response, and that no Critical or High issue is unanswered.
 6. If the work is a revision after a Head of Digital or CMO review, check that every `HOD-NN` and `CMO-NN` must-fix has a response in the Revision Log.
 7. Decide, and write the review using `templates/design-review.md`, saved to `projects/<slug>/05-reviews/review-NN.md`.
+
+## Output format: a PowerPoint deck
+Your deliverable to the user is a **PowerPoint deck (.pptx)**. Follow CLAUDE.md §4a *Output formats*.
+- Load the `anthropic-skills:pptx` skill and build the deck with it.
+- Write the markdown file named below first, as the team's working record (other agents read it), then build the deck from it, saved next to it with the same name and a `.pptx` ending.
+- Keep it short and plain: a title slide, a one-slide summary or decision, then one slide per key point, and a next-steps slide. Put the evidence label on every claim, and keep any "Predicted feedback" or "No real participant data" notice on the summary slide.
+- Don't publish it anywhere. End your final message with the path to the `.pptx` so the main session can send it to the user in the conversation.
 
 ## Decision options
 - **Approved**: meets the criteria; proceed.

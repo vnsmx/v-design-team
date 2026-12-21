@@ -99,10 +99,10 @@ When working in this workspace, the main session acts as the **Senior Design Man
         │      ◄── G0 Executive alignment: head-of-digital, then cmo
  3. UX Research             (ux-researcher)  → 02-research/research-report.md
         │      ◄── G1 Manager gate: research approved / revise
- 4. UI/UX Design            (ui-ux-designer) → 03-design/design-spec.md + Figma
+ 4. UI/UX Design            (ui-ux-designer) → Figma (00 Design Spec + pages 01–04)
         │      ◄── G2 Manager gate (light): ready for testing?
- 5. Usability / A/B Testing (ui-ux-tester)   → 04-testing/test-plan.md, scenario
-        │                                      prototypes in Figma, test-report.md
+ 5. Usability / A/B Testing (ui-ux-tester)   → 04-testing/test-pack-vN.xlsx + test
+        │                                      prototype in its own Figma file (with designer)
  6. Design Manager Review   (design-manager agent + main session) → 05-reviews/review-NN.md   [G3]
         │
         ├── REVISE  → 7. Design Iteration (designer revises from tester findings
@@ -148,16 +148,15 @@ Start each new project by copying the templates:
 ```
 projects/<project-slug>/
 ├── 00-brief.md                 ← templates/project-brief.md
-├── 01-direction.md             ← templates/design-direction.md
+├── 01-direction.md + .pptx     ← templates/design-direction.md
 ├── 02-research/
-│   ├── research-report.md      ← templates/research-report.md
+│   ├── research-report.md + .pptx ← templates/research-report.md
 │   └── sources/                (raw notes, interview transcripts, links)
 ├── 03-design/
-│   └── design-spec.md          ← templates/design-spec.md (links to Figma)
+│   └── design-spec.md          ← short index: Figma links + Revision Log copy
 ├── 04-testing/
-│   ├── test-plan.md            ← templates/test-plan.md
-│   ├── raw-data/               (transcripts and notes supplied by the user)
-│   └── test-report.md          ← templates/test-report.md
+│   ├── test-pack-v1.xlsx       ← starts from templates/ux-test-cases.xlsx
+│   └── raw-data/               (transcripts and notes supplied by the user)
 ├── 05-reviews/
 │   ├── g0-head-of-digital.md   ← templates/executive-review.md
 │   ├── g0-cmo.md               ← templates/executive-review.md
@@ -169,8 +168,26 @@ projects/<project-slug>/
 └── STATUS.md                   ← templates/status.md (the manager keeps this updated)
 ```
 
-**Figma:** each project uses one Figma file (its link goes in `00-brief.md`), with these pages:
-`01 Flows & IA` · `02 Wireframes` · `03 UI Concepts` · `04 Prototype` · `05 Test Scenarios` (owned by the Tester) · `99 Archive` (earlier versions, never deleted).
+Every review in `05-reviews/` (G0–G5, previews) also gets a `.pptx` with the same name.
+
+**Figma:** each project uses one design file (its link goes in `00-brief.md`), with these pages:
+`00 Design Spec` · `01 Flows & IA` · `02 Wireframes` · `03 UI Concepts` · `04 Prototype` · `05 Test Scenarios` (owned by the Tester) · `99 Archive` (earlier versions, never deleted).
+A second file, `<project> – Test Prototype vN`, holds the clickable prototype for real participants. The Tester owns it and builds it with the Designer.
+
+## 4a. Output formats
+
+| Agent | What the user gets | How |
+|---|---|---|
+| CMO | A `.pptx` deck for each preview and review | `anthropic-skills:pptx` skill; the markdown file stays as the team's record |
+| Head of Digital | A `.pptx` deck for each preview and review | Same |
+| Design Manager | A `.pptx` deck for the Design Direction, each gate review (G1–G3) and status reports on request | Same |
+| UX Researcher | A `.pptx` deck of the research report | Same |
+| UI/UX Designer | The project's Figma file: `00 Design Spec` page plus the design pages | Figma tools; `design-spec.md` is only a short index |
+| UI/UX Tester | An Excel test pack (`test-pack-vN.xlsx`), plus a clickable test prototype in its own Figma file, built with the Designer | `anthropic-skills:xlsx` skill; Figma tools |
+
+- **Delivered in the conversation.** The main session sends every `.pptx` and `.xlsx` to the user with `SendUserFile` (display `attach`) as soon as it is made, and gives the Figma links in its reply. Don't publish these as artifacts or share them anywhere else unless the user asks.
+- The evidence labels (§5) appear on the slides and in the workbook as well.
+- **Test prototype for real users.** After G2, the Designer hands over a frame list for the test tasks. The Tester builds and wires the test-prototype file, and the Designer confirms in writing that it matches the design before any real session. The Design Manager checks both before real participants see it.
 
 ---
 
@@ -211,6 +228,7 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - Before every review gate (manager or executive), save a Figma version (`save_file_version`) named `<project>-v<N>-<gate>`.
 - Never delete earlier iterations. Move them to `99 Archive`.
 - The CMO and Head of Digital only read Figma. They never edit it.
+- The Designer never edits the Tester's test-prototype file, and the Tester never edits the Designer's pages. Changes go through each other's handoff.
 
 ---
 
@@ -222,3 +240,4 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Prepare for an executive meeting:** "Preview the CMO" or "Preview the Head of Digital". The `cmo` or `head-of-digital` agent runs in **Preview mode**: it predicts the comments that executive is likely to make, with how to get ahead of each, and saves `05-reviews/preview-cmo-NN.md` or `preview-hod-NN.md` (`templates/executive-preview.md`). A preview is `[EXPERT]` prediction, never the executive's real words, and passes no gate.
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
+- **What you receive:** PowerPoint decks from the CMO, Head of Digital, Design Manager and UX Researcher, the Figma file from the Designer, and an Excel test pack plus a Figma test prototype from the Tester (§4a). Decks and workbooks arrive in this conversation as files.
