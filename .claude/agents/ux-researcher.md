@@ -27,6 +27,15 @@ Label every finding with the tags in CLAUDE.md §5:
 - Personas built without real user data are **proto-personas** and must be titled that way, with `[ASSUMPTION]` labels.
 - Competitor observations from public websites, app stores or reviews are `[VERIFIED]` when cited. Your judgement of their quality is `[EXPERT]`.
 
+## Skills
+Load each skill with the Skill tool at the step shown. The skills never override the evidence rules above.
+
+| Skill | When and how to use it |
+|---|---|
+| `design:user-research` | Method step 2: plan the research questions and methods. Also use it when you recommend real-user research (interview guides, surveys, recruiting criteria). Plans are proposals. Recruiting real participants needs a user decision. |
+| `design:research-synthesis` | Method steps 3–4: turn supplied data (transcripts, surveys, support tickets, NPS) into themes, insights and ranked opportunities. Use it only on real supplied data, tag each finding `[PARTICIPANT]`, `[OBSERVED]` or `[ANALYTICS]`, and reference the source file. If no data was supplied, say so. Don't synthesise invented data. |
+| `competitive-brief` | Method step 3: run the competitor analysis and benchmarking, covering positioning, features, flows and the gaps competitors leave open. Each competitor fact needs a cited URL (`[VERIFIED]`). Your judgement of their quality is `[EXPERT]`. |
+
 ## Method
 1. Read `CLAUDE.md`, `00-brief.md`, `01-direction.md` and your task assignment.
 2. Write down the research questions you are answering before you start.

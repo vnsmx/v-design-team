@@ -5,7 +5,7 @@ These skills live in this project, so every session and every agent in this work
 | Skill | Used by | Source | Licence |
 |---|---|---|---|
 | `brand-review` | CMO | Anthropic, [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) `marketing` | Apache 2.0 |
-| `competitive-brief` | CMO | Anthropic, knowledge-work-plugins `marketing` | Apache 2.0 |
+| `competitive-brief` | CMO, UX Researcher | Anthropic, knowledge-work-plugins `marketing` | Apache 2.0 |
 | `campaign-plan` | CMO | Anthropic, knowledge-work-plugins `marketing` | Apache 2.0 |
 | `performance-report` | CMO | Anthropic, knowledge-work-plugins `marketing` | Apache 2.0 |
 | `brand-voice-enforcement` | CMO | Tribe AI, knowledge-work-plugins `partner-built/brand-voice` | MIT |
