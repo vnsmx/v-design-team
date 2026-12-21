@@ -1,6 +1,6 @@
 # Status: FX Rate Alert App
 
-**Current phase:** Iteration
+**Current phase:** Review (G3)
 **Current design version:** – · **Iteration #:** 0
 **Last updated:** 2026-12-21
 
@@ -27,7 +27,8 @@
 | ui-ux-tester | Test plan, scenarios, expert/simulated test report | 04-testing/, Figma 05 | Done round 1: 26 issues (0 Critical, 7 High) |
 | ui-ux-designer | Iteration 1: answer UT-01–26, GAP-01–09 | Revision Log + Figma | Done: 29 fixed, 3 partial, 4 not fixed/deferred; v3-G3 |
 | ui-ux-tester | Expert re-check of iteration 1 | test-report.md (round 2) | Done: 22 resolved, UT-05 (High) partial, UT-27–33 new |
-| ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | In progress |
+| ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | Done: v4-G3; UT-18, GAP-08/09/10, SC-11 deferred to iteration 3 |
+| design-manager (agent) | G3 design review | 05-reviews/review-04.md | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -56,3 +57,4 @@
 | 2026-12-21 | Tester round 1 (expert/simulated only): 36 scenarios planned, 12 prototyped on 05 Test Scenarios, 26 issues, 9 design gaps, A/B plan for push timing (ready to run, not run) |
 | 2026-12-21 | Designer iteration 1: all High issues fixed; Figma version fx-rate-alert-v3-G3; prototype rebuilt (Main journey, I sell, Inbox 3 h, System states) |
 | 2026-12-21 | Tester round 2 expert re-check; Figma version fx-rate-alert-v3-test-scenarios-r2. One High (UT-05) partially resolved, blocks G3 |
+| 2026-12-21 | Designer iteration 2: UT-05 2 h rule, UT-24, UT-27–33, edit mode; Figma version fx-rate-alert-v4-G3. Tester round 3 re-check folded into the G3 review to save time (noted in review-04) |
