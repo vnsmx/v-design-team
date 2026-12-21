@@ -132,6 +132,14 @@ When working in this workspace, the main session acts as the **Senior Design Man
 - **Previews are not gates.** Before any executive meeting, the Design Manager can run the `cmo` or `head-of-digital` agent in Preview mode to predict that executive's likely comments. Fixes the user chooses to make are logged as `CMO-Pnn` / `HOD-Pnn` in the Revision Log.
 - G0 is light: it checks that the direction serves the brand, the business and the digital strategy before effort is spent. The user can choose to skip it for small projects; record that in `STATUS.md`.
 
+### Single-agent tasks
+The user doesn't have to run a full project. They can ask for one agent, or a few, on a specific task (for example "Preview the CMO on this Figma file", "Run competitor analysis on e-wallet apps", "Write test cases for this flow").
+- The Design Manager still writes the task (§2 rule 2), with the inputs the user gave (a link, a brief, files).
+- Gates and missing earlier steps don't block a single-agent task. The agent says plainly what it didn't have (for example "No research report: recommendations are [EXPERT]").
+- Evidence rules (§5) and output formats (§4a) still apply.
+- Output goes in `projects/<slug>/` when the task belongs to a project, otherwise in `quick-tasks/<YYYY-MM-DD>-<short-name>/`.
+- If the task grows into a full piece of work, the Design Manager suggests starting a project.
+
 ### Iteration loop (Designer ⇄ Tester)
 1. The Tester's report gives each issue an ID (`UT-01`, `UT-02`…), a severity, the evidence and a recommendation.
 2. The Designer answers **every** issue ID in the *Revision Log* section of `design-spec.md`: **Fixed**, **Partially fixed**, or **Not fixed + reason**.
@@ -239,5 +247,6 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
 - **Prepare for an executive meeting:** "Preview the CMO" or "Preview the Head of Digital". The `cmo` or `head-of-digital` agent runs in **Preview mode**: it predicts the comments that executive is likely to make, with how to get ahead of each, and saves `05-reviews/preview-cmo-NN.md` or `preview-hod-NN.md` (`templates/executive-preview.md`). A preview is `[EXPERT]` prediction, never the executive's real words, and passes no gate.
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
+- **Run just one agent:** name the agent and the task, and give the inputs: "Ask the Tester to write test cases for <Figma link>". See §3 *Single-agent tasks*.
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
 - **What you receive:** PowerPoint decks from the CMO, Head of Digital, Design Manager and UX Researcher, the Figma file from the Designer, and an Excel test pack plus a Figma test prototype from the Tester (§4a). Decks and workbooks arrive in this conversation as files.
