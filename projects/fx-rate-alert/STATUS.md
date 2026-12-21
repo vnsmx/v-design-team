@@ -10,7 +10,7 @@
 | G0 Executive alignment (HoD, CMO) | Approved with conditions (both). Concept, not launch | 2026-12-21 | 05-reviews/g0-head-of-digital.md, g0-cmo.md |
 | G1 Research | Approved with conditions (conditions closed 2026-12-21 by showcase defaults) | 2026-12-17 | 05-reviews/review-01.md |
 | G2 Ready to test | Proceed to testing | 2026-12-21 | 05-reviews/review-03.md |
-| G3 Design review | Not started | | |
+| G3 Design review | Approved with conditions (DM-15, DM-16 before G4) | 2026-12-21 | 05-reviews/review-04.md |
 | G4 Digital review (Head of Digital) | Not started | | |
 | G5 Final (CMO + user) | Not started | | |
 
@@ -28,7 +28,8 @@
 | ui-ux-designer | Iteration 1: answer UT-01–26, GAP-01–09 | Revision Log + Figma | Done: 29 fixed, 3 partial, 4 not fixed/deferred; v3-G3 |
 | ui-ux-tester | Expert re-check of iteration 1 | test-report.md (round 2) | Done: 22 resolved, UT-05 (High) partial, UT-27–33 new |
 | ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | Done: v4-G3; UT-18, GAP-08/09/10, SC-11 deferred to iteration 3 |
-| design-manager (agent) | G3 design review | 05-reviews/review-04.md | In progress |
+| design-manager (agent) | G3 design review | 05-reviews/review-04.md | Done: approved with conditions |
+| ui-ux-designer | Pre-G4: DM-15–19 (hero frames v4, UT-05 rule details, a11y board, tap area, copy) | Figma + spec | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -58,3 +59,4 @@
 | 2026-12-21 | Designer iteration 1: all High issues fixed; Figma version fx-rate-alert-v3-G3; prototype rebuilt (Main journey, I sell, Inbox 3 h, System states) |
 | 2026-12-21 | Tester round 2 expert re-check; Figma version fx-rate-alert-v3-test-scenarios-r2. One High (UT-05) partially resolved, blocks G3 |
 | 2026-12-21 | Designer iteration 2: UT-05 2 h rule, UT-24, UT-27–33, edit mode; Figma version fx-rate-alert-v4-G3. Tester round 3 re-check folded into the G3 review to save time (noted in review-04) |
+| 2026-12-21 | G3: design-manager agent approved with conditions. Pre-G4: DM-15 (hero frames still v2), DM-16 (2 h rule details); DM-20 before any real session |
