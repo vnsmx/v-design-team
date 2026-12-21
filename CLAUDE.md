@@ -206,3 +206,17 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
+
+---
+
+## 9. Team skills
+
+The executive reviewers load skills at their gates. The full list, with when to use each one, is in each agent's file under **Skills**. Where each skill comes from is in `.claude/skills/README.md`.
+
+| Role | Skills |
+|---|---|
+| CMO | `design:design-critique`, `brand-review`, `brand-voice-enforcement`, `competitive-brief`, `campaign-plan`, `performance-report`, `dark-pattern-check`, `persuasion-audit`, `price-framing` |
+| Head of Digital | `dataviz`, `design:design-handoff`, `design:design-system`, `design:accessibility-review`, `roadmap-update`, `metrics-review`, `analytics-tracking-plan`, `ab-test-analysis`, `pre-mortem`, `build-vs-buy-analysis` |
+
+- Skills are used to **review**. They never override the evidence rules in §5, and an executive reviewer never edits deliverables or Figma.
+- The project skills live in `.claude/skills/`, so they load in every session with no install.
