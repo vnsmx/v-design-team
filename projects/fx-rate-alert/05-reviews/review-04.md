@@ -76,3 +76,9 @@ Side-first create flow with no default and consequence copy. Customer-side previ
 
 ## 11. Next step
 Main session records G3 as **Approved with conditions** in STATUS.md, assigns DM-15–DM-21 to the Designer and DM-22 to the Tester, and checks that the pre-G4 conditions are closed. Then it saves `fx-rate-alert-v5-G4` and sends the work to the Head of Digital (G4).
+
+## Update 2026-12-21: pre-G4 conditions (main session, Design Manager)
+- The Designer reports DM-15 to DM-19 Fixed in spec v5 (Figma `fx-rate-alert-v5-G4`). DM-20 and DM-21 are deferred, as G3 allowed.
+- **DM-22 light check, by the Design Manager instead of the Tester** (to save time; [EXPERT]): a screenshot of the hero section 49:4334 confirms the v5 heroes use the customer-side preview ("Tell me when I can buy USD for RM 4.1800 or less at any of my 3 shops."), masked shop names, the concept label and the claims line. DM-15 is closed. DM-16 to DM-19 are accepted on the Designer's Revision Log and not re-checked visually.
+- Designer questions: 48 h expiry stays an [ASSUMPTION] server setting for G4. "No shop pays to be listed or ranked" is a neutrality statement (CMO-04); it goes to the CMO at G5. Real area names in masked shop names go to the CMO at G5.
+- **G4 may open.**

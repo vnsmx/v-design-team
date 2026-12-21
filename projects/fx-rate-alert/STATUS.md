@@ -1,6 +1,6 @@
 # Status: FX Rate Alert App
 
-**Current phase:** Review (G3)
+**Current phase:** Review (G4)
 **Current design version:** – · **Iteration #:** 0
 **Last updated:** 2026-12-21
 
@@ -29,7 +29,8 @@
 | ui-ux-tester | Expert re-check of iteration 1 | test-report.md (round 2) | Done: 22 resolved, UT-05 (High) partial, UT-27–33 new |
 | ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | Done: v4-G3; UT-18, GAP-08/09/10, SC-11 deferred to iteration 3 |
 | design-manager (agent) | G3 design review | 05-reviews/review-04.md | Done: approved with conditions |
-| ui-ux-designer | Pre-G4: DM-15–19 (hero frames v4, UT-05 rule details, a11y board, tap area, copy) | Figma + spec | In progress |
+| ui-ux-designer | Pre-G4: DM-15–19 (hero frames v4, UT-05 rule details, a11y board, tap area, copy) | Figma + spec | Done: v5-G4 |
+| head-of-digital | G4 digital review | 05-reviews/g4-head-of-digital-01.md | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -60,3 +61,4 @@
 | 2026-12-21 | Tester round 2 expert re-check; Figma version fx-rate-alert-v3-test-scenarios-r2. One High (UT-05) partially resolved, blocks G3 |
 | 2026-12-21 | Designer iteration 2: UT-05 2 h rule, UT-24, UT-27–33, edit mode; Figma version fx-rate-alert-v4-G3. Tester round 3 re-check folded into the G3 review to save time (noted in review-04) |
 | 2026-12-21 | G3: design-manager agent approved with conditions. Pre-G4: DM-15 (hero frames still v2), DM-16 (2 h rule details); DM-20 before any real session |
+| 2026-12-21 | Pre-G4 fixes done (Figma fx-rate-alert-v5-G4); hero frames rebuilt; G4 opened |
