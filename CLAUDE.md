@@ -159,7 +159,7 @@ projects/<project-slug>/
 ```
 
 **Figma:** each project uses one Figma file (its link goes in `00-brief.md`), with these pages:
-`01 Flows & IA` · `02 Wireframes` · `03 UI Concepts` · `04 Prototype` · `05 Test Scenarios` (owned by the Tester) · `99 Archive` (earlier versions, never deleted).
+`01 Flows & IA` · `02 Wireframes` (only if asked) · `03 UI Concepts` (coloured, clickable options) · `04 Prototype` (the chosen option, complete) · `05 Test Scenarios` (owned by the Tester) · `99 Archive` (earlier versions, never deleted).
 
 ---
 
@@ -187,8 +187,9 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 
 ## 6. Design system and guidelines
 
-- The project brief names the design system (a Figma library, a token file or a guidelines document). The Designer must use it, and the Tester and Manager check against it.
-- If no design system is given, the Designer proposes minimal foundations (type scale, colour, spacing, core components). The **Design Manager approves them** before any high-fidelity work starts.
+- The team's default design system is **Green** (see `.claude/design-system.md`). The Designer must use it unless the brief names a different one in writing, and the Tester and Manager check against it.
+- If the Green library can't be found in a project file, the Designer stops and asks. Proposing new foundations needs the user's go-ahead.
+- Design goes straight to **high-fidelity coloured screens**: there's no black-and-white wireframe stage unless the Design Manager asks for one. Every design option is a **clickable prototype** that the user can review.
 - Accessibility baseline: **WCAG 2.2 AA** unless the brief says otherwise.
 
 ---

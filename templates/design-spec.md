@@ -56,18 +56,18 @@ The Designer's recommended option (or a hybrid, saying exactly which parts come 
 ## 6. Information architecture
 Sitemap or navigation structure (a Figma link or a Mermaid diagram).
 
-## 7. Wireframes & UI concepts
-| Screen | States designed (default/empty/loading/error/success/disabled/edge) | Figma link |
-|---|---|---|
-| | | |
+## 7. Screens (high-fidelity, Green)
+| Screen | Option | States designed (default/empty/loading/error/success/disabled/edge) | Figma link | Wired in prototype? |
+|---|---|---|---|---|
+| | | | | Yes |
 
 ## 8. Prototype
-- Prototype link and starting point:
+- Prototype link and starting point for each option (`Option A – <flow>`…), and for the chosen option on `04 Prototype`:
 - Interactions covered:
 - Known gaps:
 
 ## 9. Design system usage
-- Library used:
+- Library used: Green (key from `.claude/design-system.md`), or the brief's named alternative:
 - Components used:
 - **Design-system gaps / proposed new components** (need Manager approval):
 

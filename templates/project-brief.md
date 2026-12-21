@@ -32,7 +32,7 @@ Who are they? Include any known segments, contexts or accessibility needs.
 Technical, legal or regulatory, brand, timeline and budget constraints.
 
 ## 8. Design system & guidelines
-- **Design system / Figma library:** (link, or "none — propose foundations")
+- **Design system / Figma library:** Green (team default). Name a different one here only if this project must use it.
 - **Brand guidelines:** 
 - **Accessibility target:** WCAG 2.2 AA (default)
 
