@@ -1,6 +1,6 @@
 # Design Direction: FX Rate Alert App
 
-> Owner: Design Manager. **Version: v2** · Date: 2026-12-21
+> Owner: Design Manager. **Version: v3** · Date: 2026-12-21 (v3 = v2 plus §11, the G0 must-fixes from the Head of Digital and the CMO)
 > v1 (2026-12-17) was written when the data source was still "Google". v2 reflects the user's choice of KL Money Changer, the G1 research and addendum 01, and the showcase defaults D1–D10 in `00-brief.md`. v1 is in git history.
 
 ## 1. Brief summary (manager's reading)
@@ -68,3 +68,60 @@ Research showed three things the design must get right:
 ## 10. Risks
 - Data permission (A8) is the biggest launch risk; the design can be finished but not launched without it.
 - Coverage is thin for some currencies (USD had 10 outlets on the capture day), so "My shops" may often hold 1–3 shops.
+- Operating risk (HoD S-02): the parser needs a named owner and a monitoring rule (alert the team when the share of parsable rows drops).
+
+---
+
+## 11. v3 additions from G0 (2026-12-21)
+G0 result: Head of Digital **Approved with conditions** (`05-reviews/g0-head-of-digital.md`), CMO **Approved with conditions** (`05-reviews/g0-cmo.md`). Approved as a **design concept, not a launch**. Where the two differ, the CMO's call stands (CLAUDE.md §3).
+
+### 11.1 Positioning, segment, name and tone (CMO-01, CMO-03)
+- **Positioning:** For Klang Valley people about to change cash, **Tukar** watches the counter rates at the shops you choose and tells you when one hits your number, with the shop, the time and the source, so you know before you go.
+- **Promise line:** "Know the rate before you go."
+- **Primary segment:** residents buying or selling foreign **cash** at a counter. Led by PP3 Trip Planner, then PP1 Personal Watcher. PP2 Remitter and PP4 Importer are out of MVP messaging (they use transfers, D5). All [ASSUMPTION] (proto-personas).
+- **Working name:** "Tukar" (CMO proposal, not cleared; trademark and store checks before any external use). Backup "RateKaki".
+- **Tone:** calm, plain, honest, local. Numbers first, short sentences, no hype, no exclamation marks, no urgency. Admits uncertainty ("Updated 4 h ago. Call to confirm.").
+- **Visual direction:** warm and trustworthy, distinct from banks' red/blue and crypto neon. Numbers are the hero. Side and direction are never shown by colour alone.
+- One message per screen. The first-open screen leads with the benefit.
+
+### 11.2 Claims and disclosure standard (CMO-02)
+Applies to all copy, screens and the showcase deck.
+- **Never:** "best rate in KL", "guaranteed", "real-time" or "live", "all money changers", "banks", "38 currencies" as a coverage promise, "first", "only".
+- **Always:** "Listed rate. Confirm with the shop before you go." · source on every rate ("Rates from klmoneychanger.com") · "Not affiliated with the shops listed or with klmoneychanger.com" in onboarding and About · no shop logos · hero screens and the deck carry **"Concept · sample rates captured 17 Dec 2026"**.
+- "Best in My shops" is allowed because it is scoped to the user's own set.
+
+### 11.3 Neutrality rule (CMO-04)
+Rates are ordered by rate (after freshness rules) only, never by payment. Any future partnership or sponsored placement is labelled and never changes the order.
+
+### 11.4 Provider independence and launch gate (HOD-01)
+- The app reads only from our own rates service. The device never contacts klmoneychanger.com.
+- The provider layer is pluggable and the UI names the source per rate, so another source can be added without a redesign.
+- **Launch gate:** no public release, store listing or campaign on this source without written permission or a data agreement (A8).
+
+### 11.5 Digital KPI framework (HOD-02, CMO-05)
+No baselines exist (new product). All targets are [ASSUMPTION] until set with evidence.
+| Type | Metric |
+|---|---|
+| North star | Alerts acted on: Call or Directions tapped after an alert |
+| Co-equal guardrail (CMO) | Trust: share of "Did you get this rate?" answers that are Yes |
+| Funnel | Install → onboarding done → push permission granted → first alert created (activation, first session) → alert fired → alert opened → Call / Directions |
+| Guardrails | 0 alerts fired on placeholder, stale or unavailable data · notification opt-out rate · "rate was different" reports |
+| Retention | Users with an active alert at day 30 · users who set an alert for a second trip within 6 months |
+| Acquisition | Share-a-rate events · organic vs paid mix (after launch) |
+| Quality | SC1 task success ≥ 80% first try in a real test (5–8 participants, not yet recruited) |
+
+### 11.6 System states and alert-engine rules (HOD-03)
+The design must show each of these as a screen or state by G2.
+- **Row states:** fresh · stale (older than the freshness threshold) · placeholder (0.0000 or 1970-01-01, treated as no data) · unavailable (outlet dropped out) · closed now (outside shop hours).
+- **System states:** source unreachable or blocked · parser failure (all rates suspect) · app offline · push permission denied · alert delayed.
+- **Engine rules:** one alert per crossing; then the alert pauses until the rate moves back across the target (re-arm); a cooldown between alerts for the same target; no alerts outside the chosen shops' opening hours (held until opening); never fire on stale, placeholder or unavailable rows. Freshness threshold and cooldown values are TBD from A9. Showcase screens use **24 h** freshness and **6 h** cooldown as [ASSUMPTION] placeholders.
+
+### 11.7 MVP and phasing (HOD-04)
+- **MVP:** I buy / I sell alerts, above or below, on "My shops" (option C, up to **5 shops** per alert; one shop = option A). Currency list driven by live coverage, with an "Only N shops list this currency" state. Anonymous, device-bound, no account. No location permission (Directions hands off to the maps app). Pre-permission screen before the OS push prompt, plus an in-app alert inbox (HOD-05). "Did you get this rate?" after Call or Directions (CMO-05).
+- **Phase 2 (not designed now):** charts and history, accounts and sync, daily digest, Bahasa Malaysia (design for string expansion now, CS-01), share a rate to WhatsApp (CS-03), trip end date (CS-02, the Designer may include it in MVP if it stays simple).
+- Showcase screens may use the six currencies in D3.
+
+### 11.8 Due later
+- HOD-05 (push, identity, privacy notice) and HOD-06 (event tracking plan, A/B plan as a ready-to-run plan only): by G4.
+- CMO-06 (check the com.klmoneychanger app and CurrenSeek): before G5. It needs the user to allow `play.google.com` or share screenshots. Until then, copy says what the app does, never that others don't.
+- S-02 (parser owner and monitoring rule): operating risk, recorded in §10; needs engineering.
