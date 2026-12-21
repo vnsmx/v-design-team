@@ -206,3 +206,13 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
+
+---
+
+## 9. How CMO work is shown to the user
+
+Whenever the CMO agent works (a G0 or G5 review, or any other CMO task), the user always sees the result as an **HTML page or a PowerPoint deck**, not only as markdown in chat.
+
+- **Default: HTML.** After the CMO saves its markdown review, the main session turns it into a clear HTML page: decision, key reasons, must-fix / should-fix / suggestions with owners, KPIs and evidence labels. Save it next to the markdown file with the same name and an `.html` extension (for example `05-reviews/g0-cmo.html`), publish it as a private artifact, and give the user the link.
+- **PowerPoint when the user asks for it**, or when the output is meant to be presented in a meeting: save a `.pptx` with the same name in the same folder and send it to the user.
+- The markdown review stays the record of the decision. The HTML or PPT shows the same content and never softens, shortens away or changes the CMO's decision or must-fix items.
