@@ -1,6 +1,6 @@
 # Status: FX Rate Alert App
 
-**Current phase:** Review (G4)
+**Current phase:** Final (G5)
 **Current design version:** – · **Iteration #:** 0
 **Last updated:** 2026-12-21
 
@@ -31,8 +31,9 @@
 | design-manager (agent) | G3 design review | 05-reviews/review-04.md | Done: approved with conditions |
 | ui-ux-designer | Pre-G4: DM-15–19 (hero frames v4, UT-05 rule details, a11y board, tap area, copy) | Figma + spec | Done: v5-G4 |
 | head-of-digital | G4 digital review | 05-reviews/g4-head-of-digital-01.md | Done: approved with conditions |
-| ui-ux-designer | Pre-G5: HOD-07 privacy notice, HOD-08 config table, S-06 | Figma + spec | In progress |
-| ui-ux-tester | S-05: record the DM-22 check in test-report §12 | test-report.md | In progress |
+| ui-ux-designer | Pre-G5: HOD-07 privacy notice, HOD-08 config table, S-06 | Figma + spec | Done: v6-G5 |
+| ui-ux-tester | S-05: record the DM-22 check in test-report §12 | test-report.md §12.7 | Done (2 Low leftovers R3-a, R3-b) |
+| cmo | G5 final review | 05-reviews/final-approval.md | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -65,3 +66,4 @@
 | 2026-12-21 | G3: design-manager agent approved with conditions. Pre-G4: DM-15 (hero frames still v2), DM-16 (2 h rule details); DM-20 before any real session |
 | 2026-12-21 | Pre-G4 fixes done (Figma fx-rate-alert-v5-G4); hero frames rebuilt; G4 opened |
 | 2026-12-21 | G4: Head of Digital approved with conditions; design concept may go to G5; not launch-ready (A8, A9, real SC1 sessions, legal, engineering) |
+| 2026-12-21 | Pre-G5: HOD-07 privacy notice, HOD-08 config table, HOD-09–11 events, S-06 (Figma fx-rate-alert-v6-G5). Copy/spec changes only, no flow or layout change, so the Design Manager did not re-open G3. Tester recorded round 3 checks (§12.7). G5 opened |
