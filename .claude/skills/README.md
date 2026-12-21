@@ -18,11 +18,12 @@ These skills live in this project, so every session and every agent in this work
 | `ab-test-analysis` | Head of Digital | EdgeCaser, [shipwright](https://github.com/EdgeCaser/shipwright) `plugins/leeward` | MIT |
 | `pre-mortem` | Head of Digital | EdgeCaser, shipwright `plugins/leeward` | MIT |
 | `build-vs-buy-analysis` | Head of Digital | EdgeCaser, shipwright `plugins/leeward` | MIT |
+| `test-cases` | UI/UX Tester, Design Manager | Written for this team (uses `templates/test-cases.md` and `scripts/test_cases_to_xlsx.py`) | — |
 
 **Changes from upstream**
 - The skills copied from upstream are unchanged, except that the three Leeward skills point at `.claude/vendor/leeward/docs/` for their shared rules. Leeward's helper scripts aren't included, and the skills say to skip those steps.
 - Each copied skill keeps its upstream `LICENSE` file.
-- The four skills marked "Written for this team" were written for this workspace. They are not copies of the community plugins with similar names.
+- The five skills marked "Written for this team" were written for this workspace. They are not copies of the community plugins with similar names.
 
 The agents also use these skills, which come from installed plugins and so aren't in this folder: `design:design-critique` (CMO), and `dataviz`, `design:design-handoff`, `design:design-system` and `design:accessibility-review` (Head of Digital).
 

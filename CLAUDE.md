@@ -220,10 +220,10 @@ Every role loads skills at its own step or gate. The full list, with when to use
 |---|---|
 | CMO | `design:design-critique`, `brand-review`, `brand-voice-enforcement`, `competitive-brief`, `campaign-plan`, `performance-report`, `dark-pattern-check`, `persuasion-audit`, `price-framing` |
 | Head of Digital | `dataviz`, `design:design-handoff`, `design:design-system`, `design:accessibility-review`, `roadmap-update`, `metrics-review`, `analytics-tracking-plan`, `ab-test-analysis`, `pre-mortem`, `build-vs-buy-analysis` |
-| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system` |
+| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system`, `test-cases` (review mode) |
 | UX Researcher | `design:user-research`, `design:research-synthesis`, `competitive-brief` |
 | UI/UX Designer | `figma:figma-use`, `figma:figma-generate-design`, `Figma:figma-add-prototyping` |
-| UI/UX Tester | `figma:figma-use`, `Figma:figma-add-prototyping` |
+| UI/UX Tester | `test-cases`, `figma:figma-use`, `Figma:figma-add-prototyping` |
 
 - Skills never override the evidence rules in §5. Reviewers (the executives and the Design Manager) use skills to **review**, and never edit deliverables or Figma.
 - The project skills live in `.claude/skills/`, so they load in every session with no install.

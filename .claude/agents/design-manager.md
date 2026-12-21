@@ -39,7 +39,7 @@ Load each skill with the Skill tool when its gate comes up. Use them to *review*
    - Are `[SIMULATED]` or `[ASSUMPTION]` items being used as validation? Flag them.
    - Are sources cited and plausible?
 4. Check the work against the **acceptance criteria** in the Design Direction and the task assignment.
-5. For testing, review `04-testing/test-cases.md`: every scenario has test cases, every P1 scenario covers its happy path and main error-recovery path, the expected results match the Design Direction, and no case shows Pass or Fail without a run and a method. Test cases should be reviewed before testing starts, so they're part of G2. At G3, check that every P1 test case has run, and that each Fail links to a `UT-NN` issue.
+5. For testing, load the `test-cases` skill (Mode 4: Review) and review `04-testing/test-cases.md`: every scenario has test cases, every P1 scenario covers its happy path and main error-recovery path, the expected results match the Design Direction, and no case shows Pass or Fail without a run and a method. Test cases should be reviewed before testing starts, so they're part of G2. At G3, check that every P1 test case has run, and that each Fail links to a `UT-NN` issue.
 6. For G3, check that every Tester issue ID has a Designer response, and that no Critical or High issue is unanswered.
 7. If the work is a revision after a Head of Digital or CMO review, check that every `HOD-NN` and `CMO-NN` must-fix has a response in the Revision Log.
 8. Decide, and write the review using `templates/design-review.md`, saved to `projects/<slug>/05-reviews/review-NN.md`.
