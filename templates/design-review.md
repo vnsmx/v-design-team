@@ -1,7 +1,8 @@
 # Design Manager Review: <Project name>, Review <NN>
 
-> Owner: Design Manager. Saved as `projects/<slug>/05-reviews/review-NN.md` (G4 → `final-approval.md`).
-> Gate: G1 Research / G2 Ready to test / G3 Design review / G4 Final
+> Owner: Design Manager. Saved as `projects/<slug>/05-reviews/review-NN.md`.
+> Gate: G1 Research / G2 Ready to test / G3 Design review
+> (G0, G4 and G5 are executive gates: use `templates/executive-review.md`.)
 > Date: · Reviewed by: design-manager agent (independent) + main session (final call)
 
 ## 1. What was reviewed
@@ -43,7 +44,9 @@ Notes:
 
 ## 9. Conditions *(if approved with conditions)*
 
-## 10. Escalations to the user
-Decisions that need the user (scope, budget, participants, choosing between directions).
+## 10. Escalations
+- **To the user:** scope, budget, participants, choosing between directions.
+- **To the Head of Digital:** feasibility, omnichannel, digital KPIs, delivery.
+- **To the CMO:** brand, messaging, offers, commercial goals.
 
 ## 11. Next step

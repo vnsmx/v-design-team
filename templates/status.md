@@ -9,10 +9,12 @@
 ## Gates
 | Gate | Status | Date | Review file |
 |---|---|---|---|
+| G0 Executive alignment (HoD, CMO) | Pending / Approved / Revise / Skipped | | |
 | G1 Research | Pending / Approved / Revise | | |
 | G2 Ready to test | | | |
 | G3 Design review | | | |
-| G4 Final | | | |
+| G4 Digital review (Head of Digital) | | | |
+| G5 Final (CMO + user) | | | |
 
 ## Active assignments
 | Agent | Task | Deliverable | Status |
