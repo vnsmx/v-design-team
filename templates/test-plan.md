@@ -28,6 +28,8 @@
 |---|---|---|---|---|---|---|---|---|---|
 | SC-01 | | happy | | | | | | P1 | planned |
 
+Each scenario is broken down into step-by-step test cases in `test-cases.md`.
+
 **Coverage summary:** <n> scenarios · <n> prototyped · <n> tested · **Design gaps found** (frames missing for scenarios): 
 
 ## 5. Tasks & metrics

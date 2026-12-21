@@ -89,8 +89,8 @@ When working in this workspace, the main session acts as the **Senior Design Man
         │      ◄── G1 Manager gate: research approved / revise
  4. UI/UX Design            (ui-ux-designer) → 03-design/design-spec.md + Figma
         │      ◄── G2 Manager gate (light): ready for testing?
- 5. Usability / A/B Testing (ui-ux-tester)   → 04-testing/test-plan.md, scenario
-        │                                      prototypes in Figma, test-report.md
+ 5. Usability / A/B Testing (ui-ux-tester)   → 04-testing/test-plan.md, test-cases.md,
+        │                                      scenario prototypes in Figma, test-report.md
  6. Design Manager Review   (design-manager agent + main session) → 05-reviews/review-NN.md   [G3]
         │
         ├── REVISE  → 7. Design Iteration (designer revises from tester findings
@@ -143,6 +143,7 @@ projects/<project-slug>/
 │   └── design-spec.md          ← templates/design-spec.md (links to Figma)
 ├── 04-testing/
 │   ├── test-plan.md            ← templates/test-plan.md
+│   ├── test-cases.md           ← templates/test-cases.md (every test case, for review)
 │   ├── raw-data/               (transcripts and notes supplied by the user)
 │   └── test-report.md          ← templates/test-report.md
 ├── 05-reviews/
@@ -205,6 +206,7 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Run a phase:** "Run research", "Start design", "Plan testing". The manager delegates to the right agent.
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
+- **Review test cases:** "Write the test cases" or "Show me the test cases". The Tester writes `04-testing/test-cases.md`: a summary table first, then full steps per case. Review it before testing starts. The Design Manager checks it at G2.
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
 
 ---

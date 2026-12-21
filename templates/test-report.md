@@ -1,7 +1,7 @@
 # Test Report: <Project name>, Round <N>
 
 > Owner: UI/UX Tester. Saved as `projects/<slug>/04-testing/test-report.md`.
-> Date: · Design version tested: `<project>-v<N>` · Test plan: `test-plan.md` v<N>
+> Date: · Design version tested: `<project>-v<N>` · Test plan: `test-plan.md` v<N> · Test cases: `test-cases.md` v<N>
 
 ## 0. Data basis (read first)
 | Input type | Present? | Source files | Count |
@@ -23,9 +23,9 @@ Top findings, overall readiness, and the recommended next step.
 | T1 | SC-01 | | | | | | raw-data/… |
 
 ## 3. Findings
-| ID | Finding | Scenario / screen (Figma link) | Severity (Critical/High/Medium/Low) | Evidence label | Evidence (quote / timestamp / file) | Frequency (x of n, real only) | Recommendation |
-|---|---|---|---|---|---|---|---|
-| UT-01 | | | | [OBSERVED] | raw-data/P03.md 12:40 | 3 of 5 | |
+| ID | Finding | Test case(s) | Scenario / screen (Figma link) | Severity (Critical/High/Medium/Low) | Evidence label | Evidence (quote / timestamp / file) | Frequency (x of n, real only) | Recommendation |
+|---|---|---|---|---|---|---|---|---|
+| UT-01 | | TC-01 | | | [OBSERVED] | raw-data/P03.md 12:40 | 3 of 5 | |
 
 **Severity scale:** Critical = blocks the task · High = major friction or errors · Medium = slows or confuses · Low = cosmetic or minor.
 
