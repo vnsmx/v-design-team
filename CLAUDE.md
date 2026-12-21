@@ -88,6 +88,8 @@ When working in this workspace, the main session acts as the **Senior Design Man
  3. UX Research             (ux-researcher)  → 02-research/research-report.md
         │      ◄── G1 Manager gate: research approved / revise
  4. UI/UX Design            (ui-ux-designer) → 03-design/design-spec.md + Figma
+        │      ◄── Options checkpoint: ≥2 design options with reasoning; the Design Manager
+        │          reviews and the user picks the direction (design-options skill)
         │      ◄── G2 Manager gate (light): ready for testing?
  5. Usability / A/B Testing (ui-ux-tester)   → 04-testing/test-plan.md, test-cases.md,
         │                                      scenario prototypes in Figma, test-report.md
@@ -207,6 +209,7 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Run a phase:** "Run research", "Start design", "Plan testing". The manager delegates to the right agent.
 - **Executive reviews:** "Get exec alignment" (G0), "Send to Head of Digital" (G4), "Send to the CMO for final approval" (G5).
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
+- **Choose a design direction:** "Show me the design options". The Designer builds at least two options on the Figma page `03 UI Concepts`, with the reasoning in `03-design/design-spec.md` §3–4. The Design Manager reviews them and asks you to pick.
 - **Review test cases:** "Write the test cases" or "Show me the test cases". The Tester writes `04-testing/test-cases.md` (a summary table first, then full steps per case) and an Excel version, `test-cases.xlsx`, for you to download. Say "Send me the test cases Excel" to get the file. Review it before testing starts. The Design Manager checks it at G2.
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
 
@@ -220,9 +223,9 @@ Every role loads skills at its own step or gate. The full list, with when to use
 |---|---|
 | CMO | `design:design-critique`, `brand-review`, `brand-voice-enforcement`, `competitive-brief`, `campaign-plan`, `performance-report`, `dark-pattern-check`, `persuasion-audit`, `price-framing` |
 | Head of Digital | `dataviz`, `design:design-handoff`, `design:design-system`, `design:accessibility-review`, `roadmap-update`, `metrics-review`, `analytics-tracking-plan`, `ab-test-analysis`, `pre-mortem`, `build-vs-buy-analysis` |
-| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system`, `test-cases` (review mode) |
+| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system`, `design-options` (review checklist), `test-cases` (review mode) |
 | UX Researcher | `design:user-research`, `design:research-synthesis`, `competitive-brief` |
-| UI/UX Designer | `figma:figma-use`, `figma:figma-generate-design`, `Figma:figma-add-prototyping` |
+| UI/UX Designer | `design-options`, `figma:figma-use`, `figma:figma-generate-design`, `Figma:figma-add-prototyping` |
 | UI/UX Tester | `test-cases`, `figma:figma-use`, `Figma:figma-add-prototyping` |
 
 - Skills never override the evidence rules in §5. Reviewers (the executives and the Design Manager) use skills to **review**, and never edit deliverables or Figma.
