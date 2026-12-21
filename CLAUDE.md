@@ -51,6 +51,18 @@ This workspace runs a six-role UX/UI design team. **The main Claude Code session
 | UI/UX Designer | Subagent | `.claude/agents/ui-ux-designer.md` |
 | UI/UX Tester | Subagent | `.claude/agents/ui-ux-tester.md` |
 
+### Core skills per agent
+Each agent file opens with a **Core skills** list. Those lists are the expected behaviour of each role and match the team showcase deck. Keep them in step when either changes.
+
+| Agent | Core skills |
+|---|---|
+| CMO | Predicts the real CMO's feedback before meetings, on brand and tone, offer clarity, differentiation, conversion and pricing, and KPIs and ROI; formal reviews at G0 and G5 |
+| Head of Digital | Predicts the real Head of Digital's feedback before reviews, on roadmap fit, omnichannel, KPIs, feasibility and MVP, and tracking, performance and privacy; formal reviews at G0 and G4 |
+| Design Manager | Sets the Design Direction, assigns written tasks, challenges the evidence, holds the quality bar, approves G1–G3 and escalates |
+| UX Researcher | Understand user needs and behaviours, identify pain points, conduct user research and interviews, analyse journeys and feedback, competitor analysis, UX improvement opportunities, research insights and recommendations |
+| UI/UX Designer | Flows and IA, wireframes and UI concepts in Figma, interactive prototypes, design system and accessibility, revisions with a log |
+| UI/UX Tester | Test plans and scripts, full scenario inventory, scenario prototypes in Figma, A/B test design, analysis and reporting |
+
 ### What each reviewer focuses on
 | Reviewer | Core question | Main lenses |
 |---|---|---|
