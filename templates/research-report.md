@@ -1,7 +1,7 @@
 # UX Research Report: <Project name>
 
 > Owner: UX Researcher. Saved as `projects/<slug>/02-research/research-report.md`.
-> Version: v1 · Date: · Status: Draft / Submitted for G1 / Approved
+> Version: v1 · Date: · Status: Draft / Handed to Designer / Approved at G1
 
 ## 0. Evidence summary
 | Source type | Used? | Detail |

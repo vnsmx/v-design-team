@@ -10,7 +10,7 @@ A six-role Claude Code team for UX/UI design work. The chain of authority is CMO
    bash scripts/new-project.sh my-project
    ```
 3. Fill in `projects/my-project/00-brief.md`, including the Figma file link and your design system.
-4. Tell Claude: *"New project: my-project. Read the brief and set the direction."*
+4. Tell Claude: *"New project: my-project. Read the brief and start research."*
 
 ## Structure
 
@@ -18,13 +18,13 @@ A six-role Claude Code team for UX/UI design work. The chain of authority is CMO
 .
 ├── CLAUDE.md                    Team structure, hierarchy, workflow, rules
 ├── .claude/agents/
-│   ├── cmo.md                   Chief Marketing Officer: G0 alignment, G5 final approval
-│   ├── head-of-digital.md       Head of Digital: G0 alignment, G4 digital review
-│   ├── design-manager.md        Independent reviewer for design gates (G1–G3)
+│   ├── cmo.md                   Chief Marketing Officer: G3 final approval
+│   ├── head-of-digital.md       Head of Digital: G2 digital review
+│   ├── design-manager.md        Independent reviewer for the design gate (G1)
 │   ├── ux-researcher.md
 │   ├── ui-ux-designer.md
 │   └── ui-ux-tester.md
-├── templates/                   Brief, direction, research, design spec,
+├── templates/                   Brief, research, design spec,
 │                                test plan, test report, design review,
 │                                executive review, status
 ├── scripts/new-project.sh       Creates projects/<slug>/ from the templates
@@ -33,6 +33,8 @@ A six-role Claude Code team for UX/UI design work. The chain of authority is CMO
 
 ## Workflow
 
-Brief → Manager Direction → Executive alignment (G0) → UX Research (G1) → UI/UX Design (G2) → Usability / A/B Testing → Manager Review (G3) → Iteration → Head of Digital Review (G4) → CMO Final Approval (G5)
+Brief → UX Researcher → UI/UX Designer → UI/UX Tester → Design Manager Review (G1) → Iteration → Head of Digital Review (G2) → CMO Final Approval (G3)
+
+The hierarchy is unchanged: the Design Manager still assigns all work, but its first review comes after testing.
 
 See `CLAUDE.md` for the full rules, including the evidence-labelling policy: agents never invent user feedback or test results.

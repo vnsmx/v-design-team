@@ -1,8 +1,8 @@
 # Design Manager Review: <Project name>, Review <NN>
 
 > Owner: Design Manager. Saved as `projects/<slug>/05-reviews/review-NN.md`.
-> Gate: G1 Research / G2 Ready to test / G3 Design review
-> (G0, G4 and G5 are executive gates: use `templates/executive-review.md`.)
+> Gate: G1 Design review (research, design and testing reviewed together)
+> (G2 and G3 are executive gates: use `templates/executive-review.md`.)
 > Date: · Reviewed by: design-manager agent (independent) + main session (final call)
 
 ## 1. What was reviewed
@@ -20,7 +20,7 @@ The 3–5 key reasons for this decision, each tied to evidence or to a success c
 3. 
 
 ## 4. Success-criteria check
-| Criterion (from 01-direction) | Met / Partially / Not met | Evidence |
+| Criterion (from 00-brief success metrics and constraints) | Met / Partially / Not met | Evidence |
 |---|---|---|
 | SC1 | | |
 

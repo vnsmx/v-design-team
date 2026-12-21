@@ -1,11 +1,11 @@
 # Design Specification: <Project name>
 
 > Owner: UI/UX Designer. Saved as `projects/<slug>/03-design/design-spec.md`.
-> Version: v1 · Date: · Status: Draft / Ready for testing (G2) / Submitted for review (G3)
+> Version: v1 · Date: · Status: Draft / Handed to Tester / Submitted for review (G1)
 > Figma file: <URL> · Figma version saved: `<project>-v<N>-<gate>`
 
 ## 1. Design summary
-What this design does, and how it meets the Design Direction objectives.
+What this design does, and how it meets the goals and success metrics in the brief.
 
 ## 2. Research → design traceability
 | Research item (I/P/O/R) | Design decision | Where in Figma | Evidence label |
