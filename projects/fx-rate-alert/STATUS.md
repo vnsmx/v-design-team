@@ -22,7 +22,8 @@
 | ux-researcher | Desk research, competitor analysis, addendum 01 | 02-research/ | Done |
 | head-of-digital | G0 review of direction v2 | 05-reviews/g0-head-of-digital.md | Done: approved with conditions |
 | cmo | G0 review of direction v2 | 05-reviews/g0-cmo.md | Done: approved with conditions |
-| ui-ux-designer | Foundations, flows & IA, wireframes, spec draft | 03-design/design-spec.md + Figma 01–03 | In progress |
+| ui-ux-designer | Foundations, flows & IA, wireframes, spec draft | 03-design/design-spec.md + Figma 01–03 | Done (pass 1); foundations approved with conditions (review-02) |
+| ui-ux-designer | Pass 2: DM-01–07, hi-fi UI, prototype | Figma 03–04, spec | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -46,3 +47,4 @@
 | 2026-12-17 | Project set up; brief and direction v1; research; G1 approved with conditions; data source = KL Money Changer; addendum 01 accepted |
 | 2026-12-21 | User lifted the design/testing hold: run end to end as a v-design-team showcase. Showcase defaults D1–D10 set. Direction v2. Figma file created: https://www.figma.com/design/H2Ett4Bwly0ZNUhU0Xyrid |
 | 2026-12-21 | G0: Head of Digital and CMO approved with conditions. Direction v3 (§11) adds positioning, working name "Tukar", claims standard, neutrality, provider independence, KPIs, system states, MVP |
+| 2026-12-21 | Designer pass 1: foundations (Tukar), IA + 6 flows, 39 wireframes; Figma version fx-rate-alert-v1-foundations. Design Manager review-02: foundations approved with conditions (DM-01–07) |
