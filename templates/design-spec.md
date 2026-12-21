@@ -49,9 +49,9 @@ Contrast, focus order, touch targets, labels and alt text, motion, and content r
 | DA1 | | | |
 
 ## 11. Revision Log
-> Answer **every** Tester issue ID and Manager must-fix item.
+> Answer **every** Tester issue ID and every must-fix item from the Design Manager, Head of Digital (`HOD-NN`) and CMO (`CMO-NN`).
 
-| Iteration | Source (UT-NN / Review-NN item) | Issue | Response: Fixed / Partially / Not fixed | What changed / reason | Figma link | Ready for re-check |
+| Iteration | Source (UT-NN / Review-NN item / HOD-NN / CMO-NN) | Issue | Response: Fixed / Partially / Not fixed | What changed / reason | Figma link | Ready for re-check |
 |---|---|---|---|---|---|---|
 | v2 | UT-01 | | | | | Yes |
 
