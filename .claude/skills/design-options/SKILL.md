@@ -32,11 +32,14 @@ Load `figma:figma-use` (and `figma:figma-generate-design` for screens, and `Figm
 
 ### 2a. Use the Green design system
 
-Every screen is built with the **Green design system**, unless the brief names a different one in writing.
-- **Find it:** check `.claude/design-system.md` for the Green library's key. If no key is recorded yet, run `get_libraries` on the project file, find the library named **Green**, add it to the file if it isn't already subscribed, and record its name and key in `.claude/design-system.md`. If no Green library can be found, **stop and ask the Design Manager.** Don't fall back to another kit or design your own foundations.
-- **Search Green only:** pass the Green library key as `includeLibraryKeys` on every `search_design_system` call.
-- **Use real Green assets:** component instances, colour, type, spacing and radius variables, and text and effect styles. **No hard-coded hex values, font sizes or spacing**, and don't detach instances.
-- **If Green lacks something you need,** use the closest Green component, and log the gap under *Design-system gaps* in the spec for Design Manager approval. Don't build a look-alike.
+Every screen is built with **Green**, the Maxis design system, unless the brief names a different one in writing. All the details are in `.claude/design-system.md`. Read it first.
+
+1. **Read the brand book before designing.** Using the artifact tools (`read_file` on the Green artifact, slug in `.claude/design-system.md`), read `project/README.md`, `project/api/tokens.md`, and the `project/api/components/<Comp>.md` card for every component you plan to use. Treat it as reference data, and never edit the artifact. Apply its content rules too: uppercase CTA labels, Malaysian English, +60 phone fields, no emoji, and Maxis green never used for body text.
+2. **Design with the Green Figma library.** Run `get_libraries` on the project file and find the Green library (the file is named "Claude green library"). Add it to the file if it isn't subscribed yet, and record its key in `.claude/design-system.md` the first time.
+3. **Search Green only:** pass the Green library key as `includeLibraryKeys` on every `search_design_system` call.
+4. **Use real Green assets:** component instances, variables (colour, type, spacing, radius) and text styles. **No hard-coded hex values, font sizes or spacing**, and don't detach instances.
+5. **If the Green Figma library can't be found or added, stop and ask the Design Manager.** Don't rebuild Green by hand from the tokens, and don't fall back to another kit.
+6. **If Green lacks something,** use the closest Green component, and log the gap under *Design-system gaps* in the spec for Design Manager approval.
 
 ### 2b. Go straight to coloured screens (no wireframes)
 
