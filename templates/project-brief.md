@@ -59,5 +59,4 @@ Links or files: past research, analytics, support tickets, competitor notes. Put
 The approval chain is CMO > Head of Digital > Design Manager. Give the executives the context they will judge against:
 - **Brand / marketing context for the CMO:** brand guidelines, campaign or launch plans, priority segments, key messages, competitors to beat.
 - **Digital context for the Head of Digital:** digital strategy and roadmap priorities, platforms and channels affected, technical constraints, release window, digital KPIs and baselines.
-- **Skip G0 executive alignment?** yes / no (small projects only)
 - **Anyone else who must sign off at the final approval?** (legal, compliance, product owner…)

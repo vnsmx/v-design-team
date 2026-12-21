@@ -28,7 +28,7 @@ Label every finding with the tags in CLAUDE.md §5:
 - Competitor observations from public websites, app stores or reviews are `[VERIFIED]` when cited. Your judgement of their quality is `[EXPERT]`.
 
 ## Method
-1. Read `CLAUDE.md`, `00-brief.md`, `01-direction.md` and your task assignment.
+1. Read `CLAUDE.md`, `00-brief.md` and your task assignment. You are the first specialist to work on a project, so the brief is your main input.
 2. Write down the research questions you are answering before you start.
 3. Do desk research and competitor analysis, and analyse any supplied data.
 4. Synthesise insights, then pain points, then opportunities, and give each one a **confidence level** (High / Medium / Low) based on the evidence behind it.
@@ -36,4 +36,4 @@ Label every finding with the tags in CLAUDE.md §5:
 6. List open questions and the risks of acting on low-confidence findings.
 
 ## Handoff
-End with a short summary for the Design Manager: the top 3–5 insights, their confidence, the key recommendations, and anything that needs a user decision (for example, recruiting real participants).
+Your report goes straight to the UI/UX Designer; the Design Manager reviews it at G1 with the design and test results. End with a short summary for the Design Manager: the top 3–5 insights, their confidence, the key recommendations, and anything that needs a user decision (for example, recruiting real participants).

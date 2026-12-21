@@ -19,7 +19,6 @@ fi
 t="$root/templates"
 mkdir -p "$dir"/{02-research/sources,03-design,04-testing/raw-data,05-reviews}
 cp "$t/project-brief.md"    "$dir/00-brief.md"
-cp "$t/design-direction.md" "$dir/01-direction.md"
 cp "$t/research-report.md"  "$dir/02-research/research-report.md"
 cp "$t/design-spec.md"      "$dir/03-design/design-spec.md"
 cp "$t/test-plan.md"        "$dir/04-testing/test-plan.md"

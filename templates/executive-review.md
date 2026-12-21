@@ -1,8 +1,8 @@
 # Executive Review: <Project name>, <Gate>
 
 > Owner: Head of Digital or CMO. Saved in `projects/<slug>/05-reviews/`:
-> G0 → `g0-head-of-digital.md` / `g0-cmo.md` · G4 → `g4-head-of-digital-NN.md` · G5 → `final-approval.md`
-> Gate: G0 Executive alignment / G4 Digital review / G5 Final approval
+> G2 → `g2-head-of-digital-NN.md` · G3 → `final-approval.md`
+> Gate: G2 Digital review / G3 Final approval
 > Date: · Reviewer: ☐ Head of Digital (`head-of-digital` agent) · ☐ CMO (`cmo` agent)
 
 ## 1. What was reviewed
@@ -29,7 +29,7 @@ Fill in the lenses for your role (see your agent file). Mark each one ✅ Strong
 | | | |
 
 ## 5. Business and KPI check
-| Goal or KPI (from 00-brief / 01-direction) | Baseline | Target | Is it measurable as designed? | Evidence label |
+| Goal or KPI (from 00-brief) | Baseline | Target | Is it measurable as designed? | Evidence label |
 |---|---|---|---|---|
 | | | | | |
 
