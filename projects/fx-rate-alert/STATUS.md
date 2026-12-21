@@ -1,6 +1,6 @@
 # Status: FX Rate Alert App
 
-**Current phase:** Testing
+**Current phase:** Iteration
 **Current design version:** – · **Iteration #:** 0
 **Last updated:** 2026-12-21
 
@@ -24,7 +24,8 @@
 | cmo | G0 review of direction v2 | 05-reviews/g0-cmo.md | Done: approved with conditions |
 | ui-ux-designer | Foundations, flows & IA, wireframes, spec draft | 03-design/design-spec.md + Figma 01–03 | Done (pass 1); foundations approved with conditions (review-02) |
 | ui-ux-designer | Pass 2: DM-01–07, hi-fi UI, prototype | Figma 03–04, spec | Done (v2-G2) |
-| ui-ux-tester | Test plan, scenarios, expert/simulated test report | 04-testing/, Figma 05 | In progress |
+| ui-ux-tester | Test plan, scenarios, expert/simulated test report | 04-testing/, Figma 05 | Done round 1: 26 issues (0 Critical, 7 High) |
+| ui-ux-designer | Iteration 1: answer UT-01–26, GAP-01–09 | Revision Log + Figma | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -50,3 +51,4 @@
 | 2026-12-21 | G0: Head of Digital and CMO approved with conditions. Direction v3 (§11) adds positioning, working name "Tukar", claims standard, neutrality, provider independence, KPIs, system states, MVP |
 | 2026-12-21 | Designer pass 1: foundations (Tukar), IA + 6 flows, 39 wireframes; Figma version fx-rate-alert-v1-foundations. Design Manager review-02: foundations approved with conditions (DM-01–07) |
 | 2026-12-21 | Designer pass 2: 23 hi-fi screens, 3 hero frames, prototype (Main journey, System states), event plan; Figma version fx-rate-alert-v2-G2. G2: proceed to testing (review-03) |
+| 2026-12-21 | Tester round 1 (expert/simulated only): 36 scenarios planned, 12 prototyped on 05 Test Scenarios, 26 issues, 9 design gaps, A/B plan for push timing (ready to run, not run) |
