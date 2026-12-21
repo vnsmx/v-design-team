@@ -30,6 +30,7 @@ Load each skill with the Skill tool when its gate comes up. Use them to *review*
 | `design:design-critique` | G2 and G3: give a structured critique of the Figma screens covering usability, visual hierarchy and consistency, and check them against the Design Direction. Separate must-fix from should-fix. |
 | `design:accessibility-review` | G2 and G3: check against WCAG 2.2 AA (or the level the brief sets): colour contrast, keyboard and focus order, touch target size, and screen reader labels. A Critical or High accessibility issue blocks G3. |
 | `design:design-system` | G2 and G3, and whenever the Designer proposes new foundations: check the design uses the design system named in the brief, and look for hardcoded values, one-off components and naming drift. If the brief names no system, check the proposed foundations before any high-fidelity work starts. |
+| `exec-deck` | Before a deck goes to management: review it with the skill's Step 6 checklist (the ask by slide 2, 10 or fewer main slides, 12 minutes or less of talk, takeaway headlines, one idea and one visual per slide, impact as labelled KPIs, nothing `[SIMULATED]` shown as proof). Record it in `05-reviews/deck-review-NN.md`. When the main session writes the storyline, it uses the skill's Step 1. |
 
 ## How to review
 1. Read `CLAUDE.md`, the project's `00-brief.md`, `01-direction.md` and `STATUS.md` first.

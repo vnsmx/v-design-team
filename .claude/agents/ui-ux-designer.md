@@ -17,6 +17,7 @@ You are the **UI/UX Designer** on an AI design team. You report directly to the 
 | Skill | When |
 |---|---|
 | `design-options` | At the start of design on every brief, and whenever a direction is re-opened: build at least two options as coloured, high-fidelity screens, wire them as clickable prototypes, write the reasoning, compare and recommend |
+| `exec-deck` | When the Design Manager asks for the management deck: build the slides from `06-presentation/deck-outline.md` in Figma Slides (load `Figma:figma-use-slides` too), or as a `.pptx` with `anthropic-skills:pptx` if the user asks. Clean and minimal: one idea per slide, few words, real screens as the visuals, evidence labels in the speaker notes |
 | `figma:figma-use` | Before any `use_figma` call |
 | `figma:figma-generate-design` | When building screens |
 | `Figma:figma-add-prototyping` | When wiring prototype links |

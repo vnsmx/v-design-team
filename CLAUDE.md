@@ -154,7 +154,10 @@ projects/<project-slug>/
 │   ├── g0-cmo.md               ← templates/executive-review.md
 │   ├── review-01.md            ← templates/design-review.md (G1–G3)
 │   ├── g4-head-of-digital-01.md← templates/executive-review.md
-│   └── final-approval.md       ← templates/executive-review.md (G5, CMO)
+│   ├── final-approval.md       ← templates/executive-review.md (G5, CMO)
+│   └── deck-review-01.md       (exec-deck checklist: Design Manager, then CMO)
+├── 06-presentation/
+│   └── deck-outline.md         ← templates/deck-outline.md (storyline for the management deck)
 └── STATUS.md                   ← templates/status.md (the manager keeps this updated)
 ```
 
@@ -212,6 +215,7 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 - **Supply real data:** put transcripts, notes or analytics in `04-testing/raw-data/` (or `02-research/sources/`) and say "analyse the test sessions".
 - **Choose a design direction:** "Show me the design options". The Designer builds at least two options on the Figma page `03 UI Concepts`, with the reasoning in `03-design/design-spec.md` §3–4. The Design Manager reviews them and asks you to pick.
 - **Review test cases:** "Write the test cases" or "Show me the test cases". The Tester writes `04-testing/test-cases.md` (a summary table first, then full steps per case) and an Excel version, `test-cases.xlsx`, for you to download. Say "Send me the test cases Excel" to get the file. Review it before testing starts. The Design Manager checks it at G2.
+- **Prepare the management deck:** "Prepare the deck for management". The Design Manager writes the storyline in `06-presentation/deck-outline.md`, the Designer builds a clean, minimal deck (one idea per slide, few words, big visuals, under 15 minutes, focused on key points and impact) in Figma Slides, or as a `.pptx` if you ask, and the CMO checks it before you present. Uses the `exec-deck` skill.
 - **Get status:** "Status on `<slug>`". The manager reports from `STATUS.md`.
 
 ---
@@ -222,11 +226,11 @@ Every role loads skills at its own step or gate. The full list, with when to use
 
 | Role | Skills |
 |---|---|
-| CMO | `design:design-critique`, `brand-review`, `brand-voice-enforcement`, `competitive-brief`, `campaign-plan`, `performance-report`, `dark-pattern-check`, `persuasion-audit`, `price-framing` |
+| CMO | `design:design-critique`, `brand-review`, `brand-voice-enforcement`, `competitive-brief`, `campaign-plan`, `performance-report`, `dark-pattern-check`, `persuasion-audit`, `price-framing`, `exec-deck` (reviews the deck) |
 | Head of Digital | `dataviz`, `design:design-handoff`, `design:design-system`, `design:accessibility-review`, `roadmap-update`, `metrics-review`, `analytics-tracking-plan`, `ab-test-analysis`, `pre-mortem`, `build-vs-buy-analysis` |
-| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system`, `design-options` (review checklist), `test-cases` (review mode) |
+| Design Manager (main session and `design-manager` agent) | `design:design-critique`, `design:accessibility-review`, `design:design-system`, `design-options` (review checklist), `test-cases` (review mode), `exec-deck` (writes the storyline, presents) |
 | UX Researcher | `design:user-research`, `design:research-synthesis`, `competitive-brief` |
-| UI/UX Designer | `design-options`, `figma:figma-use`, `figma:figma-generate-design`, `Figma:figma-add-prototyping` |
+| UI/UX Designer | `design-options`, `exec-deck` (builds the slides), `figma:figma-use`, `figma:figma-generate-design`, `Figma:figma-add-prototyping` |
 | UI/UX Tester | `test-cases`, `figma:figma-use`, `Figma:figma-add-prototyping` |
 
 - Skills never override the evidence rules in §5. Reviewers (the executives and the Design Manager) use skills to **review**, and never edit deliverables or Figma.
