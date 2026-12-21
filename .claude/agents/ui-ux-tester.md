@@ -34,6 +34,7 @@ You are the **UI/UX Tester** on an AI design team. You report directly to the **
 ## Deliverables
 - `projects/<slug>/04-testing/test-plan.md` (`templates/test-plan.md`): the plan, scenario inventory, scripts, discussion guide and A/B design.
 - `projects/<slug>/04-testing/test-cases.md` (`templates/test-cases.md`): every test case, with a summary table for review and full steps per case. Set its review status to **Ready for review** before testing starts. Update the statuses and results after each round, and add to the change log whenever cases change.
+- `projects/<slug>/04-testing/test-cases.xlsx`: the Excel version for the user to download and review. **Every time you create or change `test-cases.md`, regenerate it** with `python3 scripts/test_cases_to_xlsx.py projects/<slug>/04-testing/test-cases.md`, and check that the test case count it prints matches the file. Never edit the workbook by hand: the Markdown file is the master copy.
 - Figma page `05 Test Scenarios`: one prototype flow per scenario.
 - `projects/<slug>/04-testing/test-report.md` (`templates/test-report.md`): findings with IDs `UT-NN`, severity (Critical / High / Medium / Low), evidence label and source, and a recommendation.
 

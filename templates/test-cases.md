@@ -10,6 +10,7 @@
 - Each test case belongs to a scenario (`SC-NN`) in `test-plan.md`. Every scenario has at least one test case.
 - **Status** is *Not run* until the case is actually run. A case is marked Pass or Fail only after it has run, and the **Method** column says how: real participant session, expert check or simulated walkthrough.
 - A failed case links to the issue it raised (`UT-NN` in `test-report.md`).
+- **Excel version:** `test-cases.xlsx` sits next to this file. It's generated from this file with `python3 scripts/test_cases_to_xlsx.py <this file>`, so it always matches. Edit this file, not the workbook.
 
 ## 0. Coverage
 | Measure | Count |
