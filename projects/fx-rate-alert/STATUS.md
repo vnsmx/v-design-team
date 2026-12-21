@@ -11,7 +11,7 @@
 | G1 Research | Approved with conditions (conditions closed 2026-12-21 by showcase defaults) | 2026-12-17 | 05-reviews/review-01.md |
 | G2 Ready to test | Proceed to testing | 2026-12-21 | 05-reviews/review-03.md |
 | G3 Design review | Approved with conditions (DM-15, DM-16 before G4) | 2026-12-21 | 05-reviews/review-04.md |
-| G4 Digital review (Head of Digital) | Not started | | |
+| G4 Digital review (Head of Digital) | Approved with conditions (HOD-07, HOD-08 before G5). Not launch-ready | 2026-12-21 | 05-reviews/g4-head-of-digital-01.md |
 | G5 Final (CMO + user) | Not started | | |
 
 > Note: G1 ran on 2026-12-17, before the G0 gate was added to the workflow. G0 is run now on direction v2, which reflects the research.
@@ -30,7 +30,9 @@
 | ui-ux-designer | Iteration 2: UT-05 rule, UT-27–33, DM answers | Revision Log + Figma | Done: v4-G3; UT-18, GAP-08/09/10, SC-11 deferred to iteration 3 |
 | design-manager (agent) | G3 design review | 05-reviews/review-04.md | Done: approved with conditions |
 | ui-ux-designer | Pre-G4: DM-15–19 (hero frames v4, UT-05 rule details, a11y board, tap area, copy) | Figma + spec | Done: v5-G4 |
-| head-of-digital | G4 digital review | 05-reviews/g4-head-of-digital-01.md | In progress |
+| head-of-digital | G4 digital review | 05-reviews/g4-head-of-digital-01.md | Done: approved with conditions |
+| ui-ux-designer | Pre-G5: HOD-07 privacy notice, HOD-08 config table, S-06 | Figma + spec | In progress |
+| ui-ux-tester | S-05: record the DM-22 check in test-report §12 | test-report.md | In progress |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -62,3 +64,4 @@
 | 2026-12-21 | Designer iteration 2: UT-05 2 h rule, UT-24, UT-27–33, edit mode; Figma version fx-rate-alert-v4-G3. Tester round 3 re-check folded into the G3 review to save time (noted in review-04) |
 | 2026-12-21 | G3: design-manager agent approved with conditions. Pre-G4: DM-15 (hero frames still v2), DM-16 (2 h rule details); DM-20 before any real session |
 | 2026-12-21 | Pre-G4 fixes done (Figma fx-rate-alert-v5-G4); hero frames rebuilt; G4 opened |
+| 2026-12-21 | G4: Head of Digital approved with conditions; design concept may go to G5; not launch-ready (A8, A9, real SC1 sessions, legal, engineering) |
