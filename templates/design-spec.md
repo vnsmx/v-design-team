@@ -56,7 +56,7 @@ The Designer's recommended option (or a hybrid, saying exactly which parts come 
 ## 6. Information architecture
 Sitemap or navigation structure (a Figma link or a Mermaid diagram).
 
-## 7. Screens (high-fidelity, Green)
+## 7. Screens (high-fidelity)
 | Screen | Option | States designed (default/empty/loading/error/success/disabled/edge) | Figma link | Wired in prototype? |
 |---|---|---|---|---|
 | | | | | Yes |
@@ -67,7 +67,7 @@ Sitemap or navigation structure (a Figma link or a Mermaid diagram).
 - Known gaps:
 
 ## 9. Design system usage
-- Library used: Green (key from `.claude/design-system.md`), or the brief's named alternative:
+- Library used:
 - Components used:
 - **Design-system gaps / proposed new components** (need Manager approval):
 

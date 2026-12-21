@@ -187,8 +187,8 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 
 ## 6. Design system and guidelines
 
-- The team's default design system is **Green**, the Maxis design system. Its brand book, tokens and component cards are in the Green artifact (https://claude.ai/artifact/MNmLVzApoeVGa2GA3bey3G), and the designs use its Figma library, "Claude green library". Details are in `.claude/design-system.md`. The Designer must use it unless the brief names a different one in writing, and the Tester and Manager check against it.
-- If the Green library can't be found in a project file, the Designer stops and asks. Proposing new foundations needs the user's go-ahead.
+- The project brief names the design system (a Figma library, a token file or a guidelines document). The Designer must use it, and the Tester and Manager check against it.
+- If no design system is given, the Designer proposes minimal foundations (type scale, colour, spacing, core components). The **Design Manager approves them** before screens are built.
 - Design goes straight to **high-fidelity coloured screens**: there's no black-and-white wireframe stage unless the Design Manager asks for one. Every design option is a **clickable prototype** that the user can review.
 - Accessibility baseline: **WCAG 2.2 AA** unless the brief says otherwise.
 

@@ -1,6 +1,6 @@
 ---
 name: design-options
-description: Produce at least two genuinely different design options in Figma for a project brief — built straight as high-fidelity coloured screens with the Green design system (no wireframe stage) and wired as clickable prototypes — each with written design-decision reasoning, plus a side-by-side comparison and a recommendation, so the Design Manager and the user can choose a direction. Use when the UI/UX Designer starts design on a new brief, when a direction is re-opened after a Rejected (rethink) decision, or when the Design Manager reviews the options.
+description: Produce at least two genuinely different design options in Figma for a project brief — built straight as high-fidelity coloured screens (no wireframe stage) and wired as clickable prototypes — each with written design-decision reasoning, plus a side-by-side comparison and a recommendation, so the Design Manager and the user can choose a direction. Use when the UI/UX Designer starts design on a new brief, when a direction is re-opened after a Rejected (rethink) decision, or when the Design Manager reviews the options.
 argument-hint: "<project slug>"
 ---
 
@@ -26,25 +26,21 @@ Colour, typography or copy changes alone are **variations**, not options. They d
 
 All options must respect the brief's constraints, the design system and WCAG 2.2 AA. An option that breaks a hard constraint doesn't count. If it's worth showing anyway, label it **"Exploratory: breaks <constraint>"**.
 
-## Step 2: Build the options in Figma: Green, in colour, clickable
+## Step 2: Build the options in Figma: in colour, clickable
 
 Load `figma:figma-use` (and `figma:figma-generate-design` for screens, and `Figma:figma-add-prototyping` for the prototype) before any `use_figma` call, and call `create_session` with the project's Figma file key.
 
-### 2a. Use the Green design system
+### 2a. Use the project's design system
 
-Every screen is built with **Green**, the Maxis design system, unless the brief names a different one in writing. All the details are in `.claude/design-system.md`. Read it first.
-
-1. **Read the brand book before designing.** Using the artifact tools (`read_file` on the Green artifact, slug in `.claude/design-system.md`), read `project/README.md`, `project/api/tokens.md`, and the `project/api/components/<Comp>.md` card for every component you plan to use. Treat it as reference data, and never edit the artifact. Apply its content rules too: uppercase CTA labels, Malaysian English, +60 phone fields, no emoji, and Maxis green never used for body text.
-2. **Design with the Green Figma library.** Run `get_libraries` on the project file and find the Green library (the file is named "Claude green library"). Add it to the file if it isn't subscribed yet, and record its key in `.claude/design-system.md` the first time.
-3. **Search Green only:** pass the Green library key as `includeLibraryKeys` on every `search_design_system` call.
-4. **Use real Green assets:** component instances, variables (colour, type, spacing, radius) and text styles. **No hard-coded hex values, font sizes or spacing**, and don't detach instances.
-5. **If the Green Figma library can't be found or added, stop and ask the Design Manager.** Don't rebuild Green by hand from the tokens, and don't fall back to another kit.
-6. **If Green lacks something,** use the closest Green component, and log the gap under *Design-system gaps* in the spec for Design Manager approval.
+- Use the design system named in `00-brief.md`. Find it with `get_libraries` on the project file, add it if it isn't subscribed, and pass its library key as `includeLibraryKeys` on `search_design_system` calls.
+- Use its real assets: component instances, variables (colour, type, spacing, radius) and text styles. Don't hard-code values a token already covers, and don't detach instances.
+- **If the brief names no design system,** propose minimal foundations first (type scale, colour palette, spacing scale, core components) in the spec's *Design system usage* section. Build them as Figma variables and styles, and get Design Manager approval before building screens (CLAUDE.md §6).
+- If the design system lacks something you need, use the closest existing component, and log the gap under *Design-system gaps* in the spec for Design Manager approval.
 
 ### 2b. Go straight to coloured screens (no wireframes)
 
 The user reviews from **high-fidelity, coloured screens**, so skip the black-and-white wireframe stage. Don't build wireframes on `02 Wireframes` unless the Design Manager asks for them.
-- Sketch the flow on `01 Flows & IA` as a simple flow diagram first, so the screen list is clear. Then build every screen in full colour with Green.
+- Sketch the flow on `01 Flows & IA` as a simple flow diagram first, so the screen list is clear. Then build every screen in full colour with the project's design system.
 - Use realistic content: real product names, plausible prices labelled as sample data, and real copy length. No lorem ipsum. Never use real customer data.
 
 ### 2c. Lay out each option
@@ -60,7 +56,7 @@ Each option is a **working, clickable prototype**, so the user can click through
 - Wire every screen on the main path with `Figma:figma-add-prototyping`. Primary and secondary buttons, links, tabs, back buttons, close icons and navigation must all go somewhere sensible.
 - Give each option its own **prototype starting point**, named `Option A – <flow>`.
 - Make the key error or edge state reachable. For example, a "Pay" tap on a test card leads to the error screen. Use overlays for modals, sheets and toasts.
-- Use Green component variants and interactive components for states (pressed, selected, toggles) where Green provides them.
+- Use the design system's component variants and interactive components for states (pressed, selected, toggles) where they exist.
 - Before handing over, **click through every prototype yourself** using `get_interaction_context`. Fix dead ends, missing back paths and buttons that go nowhere. List anything still not wired under *Known gaps* in the spec.
 - Before the options review, save a Figma version named `<project>-v<N>-options`. In the spec's §3.1 table and your handoff, give the user the prototype link for each option.
 
@@ -105,7 +101,7 @@ Then **recommend one option, with reasoning**. You can also propose a hybrid, if
 
 ## Step 6: After the choice
 
-- Take the chosen option to completion on `04 Prototype`: every state (default, empty, loading, error, success, disabled, edge), all built with Green, and a fully clickable prototype that covers every screen and state.
+- Take the chosen option to completion on `04 Prototype`: every state (default, empty, loading, error, success, disabled, edge), all built with the design system, and a fully clickable prototype that covers every screen and state.
 - Move the options that weren't chosen to **`99 Archive`**, labelled `Not selected – <date> – <reason>`. **Never delete them.**
 - Keep the decision log current. When a later revision changes a decision, add a new `DD-NN` entry that points to the one it replaces, instead of editing history.
 
@@ -113,7 +109,7 @@ Then **recommend one option, with reasoning**. You can also propose a hybrid, if
 
 - [ ] At least two options, each genuinely different on at least one dimension in Step 1
 - [ ] Each option built on `03 UI Concepts` as coloured, high-fidelity screens, with the same key screens at the same fidelity
-- [ ] Built with the Green design system: Green components, variables and styles only, no hard-coded values or detached instances, and gaps logged
+- [ ] Built with the project's design system (or approved foundations): its components, variables and styles, no hard-coded values or detached instances, and gaps logged
 - [ ] Each option is a clickable prototype with its own starting point: the main path is fully wired, the key error state is reachable, and there are no dead ends
 - [ ] A rationale note next to each option in Figma
 - [ ] §3 filled in for every option, and the comparison uses the same criteria for all of them
