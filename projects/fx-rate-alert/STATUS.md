@@ -1,7 +1,8 @@
 # Status: FX Rate Alert App
 
-**Current phase:** Final (G5)
-**Current design version:** – · **Iteration #:** 0
+**Current phase:** Final (G5): waiting for user sign-off
+**Current design version:** `fx-rate-alert-v7-final`
+**Iteration #:** 2 (+ pre-G4, pre-G5 and CMO-07 fix rounds)
 **Last updated:** 2026-12-21
 
 ## Gates
@@ -12,7 +13,7 @@
 | G2 Ready to test | Proceed to testing | 2026-12-21 | 05-reviews/review-03.md |
 | G3 Design review | Approved with conditions (DM-15, DM-16 before G4) | 2026-12-21 | 05-reviews/review-04.md |
 | G4 Digital review (Head of Digital) | Approved with conditions (HOD-07, HOD-08 before G5). Not launch-ready | 2026-12-21 | 05-reviews/g4-head-of-digital-01.md |
-| G5 Final (CMO + user) | Not started | | |
+| G5 Final (CMO + user) | CMO: approved with conditions (concept; internal deck OK after CMO-07, CMO-11; launch not approved). **User sign-off pending** | 2026-12-21 | 05-reviews/final-approval.md |
 
 > Note: G1 ran on 2026-12-17, before the G0 gate was added to the workflow. G0 is run now on direction v2, which reflects the research.
 
@@ -33,7 +34,8 @@
 | head-of-digital | G4 digital review | 05-reviews/g4-head-of-digital-01.md | Done: approved with conditions |
 | ui-ux-designer | Pre-G5: HOD-07 privacy notice, HOD-08 config table, S-06 | Figma + spec | Done: v6-G5 |
 | ui-ux-tester | S-05: record the DM-22 check in test-report §12 | test-report.md §12.7 | Done (2 Low leftovers R3-a, R3-b) |
-| cmo | G5 final review | 05-reviews/final-approval.md | In progress |
+| cmo | G5 final review | 05-reviews/final-approval.md | Done: approved with conditions |
+| ui-ux-designer | CMO-07, CMO-08, R3-a, R3-b | Figma v7-final, spec v7 | Done |
 
 ## Open issues
 | ID | Severity | Owner | Status |
@@ -67,3 +69,4 @@
 | 2026-12-21 | Pre-G4 fixes done (Figma fx-rate-alert-v5-G4); hero frames rebuilt; G4 opened |
 | 2026-12-21 | G4: Head of Digital approved with conditions; design concept may go to G5; not launch-ready (A8, A9, real SC1 sessions, legal, engineering) |
 | 2026-12-21 | Pre-G5: HOD-07 privacy notice, HOD-08 config table, HOD-09–11 events, S-06 (Figma fx-rate-alert-v6-G5). Copy/spec changes only, no flow or layout change, so the Design Manager did not re-open G3. Tester recorded round 3 checks (§12.7). G5 opened |
+| 2026-12-21 | G5: CMO approved with conditions. CMO-07 copy fix, CMO-08, R3-a/b done (Figma fx-rate-alert-v7-final). CMO-11 deck guardrails applied by the Design Manager in the showcase deck. Waiting for user sign-off |
