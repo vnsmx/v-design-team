@@ -10,11 +10,17 @@
 - **Date:** 2026-12-22
 
 ### Plans
-| Plan name **[GIVEN]** | Price **[GIVEN]** | Data, calls, 5G, roaming, device, contract |
-|---|---|---|
-| Green 199 | 199 | Not supplied |
-| Green 169 | 169 | Not supplied |
-| Green 139 | 139 | Not supplied |
+All rows **[GIVEN]**; contents supplied 2026-12-22.
+
+| | Green 139 | Green 169 | Green 199 |
+|---|---|---|---|
+| Price per month | RM139 | RM169 | RM199 |
+| Sharelines | 3 | 4 | 5 |
+| Data | Unlimited | Unlimited | Unlimited |
+| Calls | Unlimited | Unlimited | Unlimited |
+| Device offers | Fewest options, highest device prices | Middle | Most options, lowest device prices |
+
+**Not supplied:** whether sharelines are included in the price or cost extra each; what each shareline gets; limits on "unlimited" (speed, hotspot, fair usage); 5G; roaming; device models and prices; contract length; whether prices include service tax.
 
 The plan name is the same as the price **[GIVEN]**. Currency is RM and billing is monthly **[GIVEN, confirmed 2026-12-22]**.
 
