@@ -1,8 +1,8 @@
 # Design Specification: Green mobile plans web page
 
 > Owner: UI/UX Designer
-> Version: v3 · Date: 2026-12-22 · Status: Design stage 1, concepts ready for a decision
-> Figma file: https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF · Version saved: `green-mobile-plans-v3-colour`
+> Version: v4 · Date: 2026-12-22 · Status: Design stage 2, Concept B prototype ready for review
+> Figma file: https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF · Version saved: `green-mobile-plans-v4-prototype`
 
 > **The design rationale is in Figma, not here.** Read the `Rationale/…` panel beside each design. This file is the record of links, checks and revisions.
 >
@@ -12,14 +12,16 @@
 | Design | Design frame | Rationale panel | Updated in |
 |---|---|---|---|
 | Concept A, all states | [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-602) · [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-828) | [Concept A](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1752) | v3 |
-| Concept B, all states | [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1338) · [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1596) | [Concept B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1804) | v3 |
+| **Concept B prototype** | [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1588) · [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1590) | [Concept B prototype](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1445) | v4 |
+| Prototype loading and error states | [first frame](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1229) | [Loading and error states](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1499) | v4 |
+| Concept B, all states | [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1338) · [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1596) | [Concept B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1804) | v4 |
 | Foundations and components | [foundations](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661) · [components](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=13-2) | [Foundations](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1705) | v3 |
 | Wireframes A | [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1645) · [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1754) | [Wireframes A](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1536) | v3 |
 | Wireframes B | [desktop](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1880) · [mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1979) | [Wireframes B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-1781) | v3 |
-| Purchase flow | [flow](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2079) | [Purchase flow](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2153) | v3 (colour only) |
+| Purchase flow | [flow](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2079) | [Purchase flow](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2153) | v3 (colour only; diagram text v4) |
 | Page structure | [structure](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2123) | [Page structure](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=16-2180) | v3 |
 
-Concept comparison and recommendation: [Start here: Concept A or B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1843)
+Concept comparison and decision (v4): [Start here: Concept A or B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1843)
 
 ## 2. Research → design index
 "Partly" means that facts are missing unless the row says otherwise.
@@ -46,8 +48,9 @@ Concept comparison and recommendation: [Start here: Concept A or B](https://www.
 ## 3. Decision status
 | Decision | Chosen by | Date |
 |---|---|---|
-| Concept A or B | Not decided | |
-| Foundations and components | Not approved yet | |
+| Concept B goes forward; Concept A stays viewable | User | 2026-12-22 |
+| v3 foundations and components, for the prototype | Design Manager | 2026-12-22 |
+| Suggested greens; v4 hover, pressed and focus looks | Not confirmed | |
 | Page ends at "Continue to sign-up" (A7) | Not confirmed | |
 
 ## 4. User flows
@@ -75,13 +78,46 @@ The mobile summary bar stays at the bottom of the screen after a choice, once th
 **Earlier versions:** page `99 Archive`, frames starting `v1/` and `v2/`. They are standalone copies and keep their original look.
 
 ## 7. Prototype
-Not started. Out of scope for stage 1.
+**Open it:** [Mobile, 390 px](https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A4&scaling=contain&node-id=38-1588&starting-point-node-id=38%3A1588) · [Desktop, 1440 px](https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A4&scaling=contain&node-id=38-1590&starting-point-node-id=38%3A1590). Restart the prototype to clear a choice.
+
+| Part | Mobile | Desktop |
+|---|---|---|
+| Page (start) | [38:1588](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1588) | [38:1590](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1590) |
+| Handover | [38:1589](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1589) | [38:1591](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1591) |
+| Match panel, 21 versions | [38:3737](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-3737) | [38:2664](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-2664) |
+| Line question, 7 versions | [39:2742](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=39-2742) | [39:2462](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=39-2462) |
+| Menu / bottom bar | [40:1227](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=40-1227) / [40:1210](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=40-1210) | Not needed |
+| Match loading / error (static) | [42:1229](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1229) / [42:1260](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1260) | [42:1319](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1319) / [42:1350](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1350) |
+| Handover loading / error (static) | [42:1293](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1293) / [42:1305](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1305) | [42:1383](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1383) / [42:1395](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1395) |
+
+**Interactions**
+| Action | Result |
+|---|---|
+| Tap 1 to 6, any time | Lowest-priced plan that covers it: 1 to 4 Green 139, 5 Green 169, 6 Green 199. This resets any plan picked by hand |
+| Choose a plan in the list, or "Better device offers" | Panel changes to that plan. Bigger than needed: shows unused lines, the lower price and "Go back". Too small: says how many lines short, and Continue becomes "Switch to Green ..." |
+| Choose a plan before any number | Shows the plan and asks for a number to check the fit. Continue still works |
+| Compare all three plans, header or menu links, Moving from another provider? | Scrolls to the section |
+| Questions | Each opens and closes. Unanswered ones show a TBC answer |
+| Continue | Handover with the same plan, price and lines |
+| Change lines or plan | Back to the top of the page with the choice kept |
+
+One page per screen size is driven by [variables](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1588) in the "Prototype state" collection, not by page copies.
+
+**Check, 22 December:** a script read the stored click actions and followed all 239 state-and-click combinations on each screen size. It reached 22 states, including the start, and every one showed the right plan, row and button. All 551 interactions set on page 04 have a valid target. **The prototype has not been played in Figma's viewer**, so scrolling, hover and the bottom bar need a hands-on check.
+
+**Known gaps**
+- **Bottom bar:** Figma cannot detect when a button leaves the view. The bar shows after a number is tapped or when the pointer or a tap reaches a lower section, and hides on reaching the match. It can show at the wrong moment.
+- **Bahasa Malaysia:** the EN / BM switch does nothing. No translation exists.
+- **Keyboard and screen reader:** not possible in Figma. Focus is shown as component states only.
+- **Pressed state:** drawn for question rows but not wired. Plan rows have a hover underline on "Choose" only.
+- **Not wired:** footer links, wordmark, loading and error frames, sign-up.
 
 ## 8. Design system usage
 - **Library used:** none. The brief names none, and the available Maxis libraries were left out so the page does not resemble Maxis.
-- **Foundations** ([board](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661)): 19 colour variables (2 for wireframes only), 12 spacing, 4 radius, 10 text styles in Figtree. A further 6 annotation styles are only for rationale panels.
+- **Foundations** ([board](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661)): 19 colour variables, 11 prototype-state variables (2 for wireframes only), 12 spacing, 4 radius, 10 text styles in Figtree. A further 6 annotation styles are only for rationale panels.
 - **Components** ([board](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=13-2)): SIM line, Button, Quiet link, Placeholder, Line number button, FAQ item, Plan card, Plan row, Header, Footer, Mobile summary bar and three page sections.
-- **Status:** all proposed. They need manager approval.
+- **Added in v4:** hover and pressed for Button, Line number button, Quiet link and FAQ item; focus for Quiet link, FAQ item and the selected number; a "Selected" version of Plan row for a plan picked by hand. Page 04 also holds prototype parts: match panel, line question, header link, menu button, bottom bar text and handover summary.
+- **Status:** v3 parts approved by the Design Manager for the prototype. The v4 additions need approval.
 
 | Colour | Hex | Source | Use |
 |---|---|---|---|
@@ -127,6 +163,9 @@ Ratios are calculated with the WCAG formula. Minimums: 4.5:1 for normal text, 3:
 - **Lines without colour:** solid, outlined, or dashed and empty, always with the count in text.
 - **Selection:** a tick every time. Plans also say "Selected" or "Your match".
 - **Targets:** buttons 50 px tall, number buttons 64 px (52 px on mobile), quiet links 46 px, header links 44 px, footer links 36 px.
+- **Hover and pressed:** primary button turns deep green, then near-black. Links gain an underline. Numbers turn mist, then sage. All text stays above 4.5:1.
+- **Motion:** 0.5 seconds or less. For build, respect the reduced-motion setting.
+- **Loading and error:** the message is in words, and the choice is repeated. For build, announce both.
 - **Focus:** a navy ring separated from the control by a white gap.
 - **Smallest text:** 14 px.
 - **For build:** the number buttons are one radio group. Announce the match without moving focus. Line icons are decorative. The summary bar must not cover the focused item.
@@ -147,10 +186,13 @@ Ratios are calculated with the WCAG formula. Minimums: 4.5:1 for normal text, 3:
 | DA9 | The look does not suggest an eco promise or Maxis | [Foundations](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661) | First-impression survey |
 | DA10 | "4 lines. RM139 a month." and "Or up to 6 lines for RM199" are understood as two different plans | [A mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-828) | Ask what RM139 buys, and what 6 lines cost |
 | DA11 | People moving provider notice the link to Questions | [A selected](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-948) | Ask them to find how to keep their number |
+| DA12 | People understand why a new number resets the plan | [Prototype](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1588) | Pick Green 199, change the number, ask what happened |
+| DA13 | "Not enough lines" and "Switch to" feel helpful, not blocking | [Match panel](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-3737) | Ask for 6 lines, then pick Green 139 |
 
 ## 11. Revision Log
 | Iteration | Source | Issue | Response | What changed / reason | Figma link | Ready for re-check |
 |---|---|---|---|---|---|---|
+| v4 | USR-05 | Prototype Concept B and keep Concept A viewable | Fixed, with known gaps in section 7 | Clickable prototype on page 04 for mobile and desktop. Concept A's frames and panel are unchanged on page 03 and labelled "Alternative, kept for reference". Concept B's concept frames also stay, labelled "Chosen, in prototype". Comparison panel records the decision | [Prototype](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=38-1588) · [Concept A](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-602) · [Comparison](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1843) | Yes |
 | v3 | USR-04 | Use #266975, #CDE0C9, #E0ECDE, with #02457A as the highlight, and suggest more greens | Fixed | All four user colours in place, plus four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2. Old greens and greys remain only in the archive. Text on the sage row changed to near-black, because grey and teal miss 4.5:1 there. On phones, the bottom bar waits until the main button is out of view, so navy stays scarce. The suggested greens need approval | [Foundations board](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661) · [Foundations rationale](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1705) | Yes |
 | v3 | DM-03 | Headline could suggest RM139 covers 6 lines | Fixed | Now "4 lines. RM139 a month." then "Or up to 6 lines for RM199. Every line is in the price." Changed in both concepts, all states with the headline, the wireframes and the page structure | [A](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-602) · [B](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1338) | Yes |
 | v2 | USR-01 | Remove #FFB8D1 and its tints | Fixed | Pink removed from the variables, components, boards and every current page and state. Replaced by white, light grey and brand green. Contrast recalculated. It remains only in the v1 archive. The colours in this row were replaced in v3 | [Foundations](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=15-1661) | Yes |
@@ -161,8 +203,8 @@ Ratios are calculated with the WCAG formula. Minimums: 4.5:1 for normal text, 3:
 
 ## 12. Open questions for the Design Manager
 **For the user to decide**
-1. Which concept goes forward, A or B?
-2. Does the page end at "Continue to sign-up"?
+1. Does the page end at the handover to sign-up?
+2. Should changing the number reset a plan picked by hand? The prototype does this.
 
 **Facts the business must supply**
 
@@ -177,5 +219,5 @@ Ratios are calculated with the WCAG formula. Minimums: 4.5:1 for normal text, 3:
 
 **For the manager**
 
-11. Are the proposed foundations and components approved, including the four suggested greens?
+11. Are the v4 hover, pressed and focus looks approved?
 12. The research report cites insights I13 to I16, but its insights table stops at I12. Should the researcher restore the missing rows?
