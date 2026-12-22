@@ -1,7 +1,7 @@
 # Status: Green mobile plans web page
 
 **Current phase:** Design, stage 1 delivered; waiting for the user to pick a concept
-**Current design version:** green-mobile-plans-v2-restyle
+**Current design version:** green-mobile-plans-v3-colour
 **Last updated:** 2026-12-22
 
 ## Gates
@@ -18,7 +18,7 @@
 | Agent | Task | Deliverable | Status |
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
-| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v3 colour update in progress; concept choice still open |
+| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v3 delivered; waiting for concept choice |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -27,10 +27,11 @@
 | RS-01: no source page could be opened, so there are no `[VERIFIED]` findings and the 5-competitor criterion is not met | High | User (network access or page captures), then ux-researcher | Accepted as a known gap at G1; check before launch |
 | RS-02: plan contents. Sharelines, data, calls and device offers supplied 2026-12-22; sharelines confirmed as included; limits, contract, tax and device details still missing | High | User | Partly resolved |
 | RS-03: research report refers to insights I13–I16 but they are missing from its insights table | Low | ux-researcher | Open; researcher is not active |
-| DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Open, for the next design round |
+| DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Fixed in v3: "4 lines. RM139 a month." |
 
 ## Waiting on user
 - **Which concept goes forward: A (side by side) or B (how many lines?)**
+- Confirm the four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2
 - Remaining plan details: limits on "unlimited", 5G, roaming, contract length, device list and prices
 - Do the prices include service tax?
 - Is matching Maxis's reported 139 / 169 / 199 price points deliberate, and why should people choose Green?
@@ -53,3 +54,4 @@
 | 2026-12-22 | User asked for design rationale to be shown in Figma, not a repo file. Team instructions updated; Designer adding rationale panels to v2. |
 | 2026-12-22 | Designer delivered v2: no pink, minimalist style, rationale panels in Figma. Manager checked the full pages and panels. Not tested with users. |
 | 2026-12-22 | User supplied a colour palette with #02457A as the highlight, and asked for more green shades. Designer updating both concepts to v3. |
+| 2026-12-22 | Designer delivered v3: user palette, navy highlight, four suggested greens, corrected headline. Manager checked the full pages and foundations. Not tested with users. |
