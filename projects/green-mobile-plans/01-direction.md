@@ -1,6 +1,6 @@
 # Design Direction: Green mobile plans web page
 
-> Owner: Design Manager. Version: **v1.2** · Date: 2026-12-22 (v1.1 added the user's visual style direction, v1.2 their colour palette)
+> Owner: Design Manager. Version: **v1.3** · Date: 2026-12-22 (v1.3 records the concept choice, v1.1 added the user's visual style direction, v1.2 their colour palette)
 > G0 executive alignment is deferred: the user has kept the executives on hold.
 
 ## 1. Brief summary (manager's reading)
@@ -57,12 +57,13 @@ Research is approved: see `05-reviews/review-01.md`.
 | Phase | Agent | Deliverable | Status |
 |---|---|---|---|
 | Research | ux-researcher | 02-research/ | Approved |
-| Design, stage 1 | ui-ux-designer | Flow and IA, wireframes, proposed foundations, two page concepts on mobile and desktop, design-spec v1 | Assigned |
-| Design, stage 2 | ui-ux-designer | Chosen concept in full, all states, prototype | After the user picks a concept |
+| Design, stage 1 | ui-ux-designer | Flow and IA, wireframes, proposed foundations, two page concepts on mobile and desktop, design-spec | Delivered (v3) |
+| Design, stage 2 | ui-ux-designer | Concept B in full, all states, clickable prototype on mobile and desktop | Assigned |
 | Testing | ui-ux-tester | — | On hold by user instruction |
 
 ## 9. Decisions requiring user approval
-- Which concept to take forward
+- **Decided by the user, 2026-12-22: Concept B ("How many lines?") goes forward to prototype.** Concept A stays viewable: keep its full pages, states and rationale panel on `03 UI Concepts`, labelled as the alternative. Do not archive, delete or overwrite it.
+- **Decided by the Design Manager, 2026-12-22:** the v3 foundations and components are approved for the prototype. Reasons: they use the user's palette, text pairs meet 4.5:1, and no design system was supplied. The four suggested greens stay open to change by the user.
 - A7 page scope; tax status; contract and device facts
 
 ## 10. Risks

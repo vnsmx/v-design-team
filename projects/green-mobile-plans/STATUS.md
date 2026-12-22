@@ -1,6 +1,6 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Design, stage 1 delivered; waiting for the user to pick a concept
+**Current phase:** Design, stage 2: Concept B prototype
 **Current design version:** green-mobile-plans-v3-colour
 **Last updated:** 2026-12-22
 
@@ -18,7 +18,7 @@
 | Agent | Task | Deliverable | Status |
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
-| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v3 delivered; waiting for concept choice |
+| ui-ux-designer | Design, stage 2: Concept B prototype | 03-design/design-spec.md + Figma | In progress |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -30,7 +30,6 @@
 | DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Fixed in v3: "4 lines. RM139 a month." |
 
 ## Waiting on user
-- **Which concept goes forward: A (side by side) or B (how many lines?)**
 - Confirm the four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2
 - Remaining plan details: limits on "unlimited", 5G, roaming, contract length, device list and prices
 - Do the prices include service tax?
@@ -55,3 +54,4 @@
 | 2026-12-22 | Designer delivered v2: no pink, minimalist style, rationale panels in Figma. Manager checked the full pages and panels. Not tested with users. |
 | 2026-12-22 | User supplied a colour palette with #02457A as the highlight, and asked for more green shades. Designer updating both concepts to v3. |
 | 2026-12-22 | Designer delivered v3: user palette, navy highlight, four suggested greens, corrected headline. Manager checked the full pages and foundations. Not tested with users. |
+| 2026-12-22 | User chose Concept B for prototyping and asked for Concept A to stay viewable. Manager approved the v3 foundations. Designer assigned stage 2. |
