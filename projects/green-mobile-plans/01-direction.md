@@ -1,6 +1,6 @@
 # Design Direction: Green mobile plans web page
 
-> Owner: Design Manager. Version: **v1.1** · Date: 2026-12-22 (v1.1 adds the user's visual style direction)
+> Owner: Design Manager. Version: **v1.2** · Date: 2026-12-22 (v1.1 added the user's visual style direction, v1.2 their colour palette)
 > G0 executive alignment is deferred: the user has kept the executives on hold.
 
 ## 1. Brief summary (manager's reading)
@@ -28,7 +28,8 @@ Targets are starting points `[EXPERT]`, to be confirmed with the user before tes
 - **One honest price.** Same figure at every step, terms beside it.
 - **Say shared things once.** Unlimited data and calls do not belong in the comparison.
 - **Green is a name, not an eco claim.**
-- **Minimalist, Apple-style approach (user direction).** Generous white space, large clear type, one idea per section, neutral surfaces, one accent colour, few borders and boxes. This means the approach only: no Apple logos, product images, fonts, icons or copied layouts.
+- **Minimalist, Apple-style approach (user direction).** Generous white space, large clear type, one idea per section, neutral surfaces, a restrained palette, few borders and boxes. This means the approach only: no Apple logos, product images, fonts, icons or copied layouts.
+- **Colour palette.** From the user: teal green #266975, sage #CDE0C9, mist #E0ECDE, and navy **#02457A as the highlight for things that need more visibility**. Suggested by the manager, for the user to confirm: deep green #163F46, fern #4F8068, leaf #8DB596, dew #F3F8F2. Navy is used sparingly so it keeps its effect.
 - **No pink.** The user rejected #FFB8D1; its paler tints go too.
 
 ## 5. Key assumptions to challenge

@@ -18,7 +18,7 @@
 | Agent | Task | Deliverable | Status |
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
-| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v2 delivered; waiting for concept choice |
+| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v3 colour update in progress; concept choice still open |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -52,3 +52,4 @@
 | 2026-12-22 | User rejected pink #FFB8D1 and asked for a minimalist, Apple-style approach. Designer restyling both concepts. |
 | 2026-12-22 | User asked for design rationale to be shown in Figma, not a repo file. Team instructions updated; Designer adding rationale panels to v2. |
 | 2026-12-22 | Designer delivered v2: no pink, minimalist style, rationale panels in Figma. Manager checked the full pages and panels. Not tested with users. |
+| 2026-12-22 | User supplied a colour palette with #02457A as the highlight, and asked for more green shades. Designer updating both concepts to v3. |
