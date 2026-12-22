@@ -1,7 +1,7 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Design, stage 1 (foundations, wireframes, two concepts)
-**Current design version:** none
+**Current phase:** Design, stage 1 delivered; waiting for the user to pick a concept
+**Current design version:** green-mobile-plans-v1-concepts
 **Last updated:** 2026-12-22
 
 ## Gates
@@ -18,7 +18,7 @@
 | Agent | Task | Deliverable | Status |
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
-| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | In progress |
+| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | Delivered, awaiting concept choice |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -26,8 +26,10 @@
 |---|---|---|---|
 | RS-01: no source page could be opened, so there are no `[VERIFIED]` findings and the 5-competitor criterion is not met | High | User (network access or page captures), then ux-researcher | Accepted as a known gap at G1; check before launch |
 | RS-02: plan contents. Sharelines, data, calls and device offers supplied 2026-12-22; sharelines confirmed as included; limits, contract, tax and device details still missing | High | User | Partly resolved |
+| RS-03: research report refers to insights I13–I16 but they are missing from its insights table | Low | ux-researcher | Open; researcher is not active |
 
 ## Waiting on user
+- **Which concept goes forward: A (side by side) or B (how many lines?)**
 - Remaining plan details: limits on "unlimited", 5G, roaming, contract length, device list and prices
 - Do the prices include service tax?
 - Is matching Maxis's reported 139 / 169 / 199 price points deliberate, and why should people choose Green?
@@ -45,3 +47,4 @@
 | 2026-12-22 | User supplied plan contents. Researcher asked to update the report to v2. |
 | 2026-12-22 | Research report v2 and 10-minute summary submitted. Still search-only. |
 | 2026-12-22 | User approved the research and confirmed sharelines are included. Direction v1 written, Figma file created, Designer started. |
+| 2026-12-22 | Designer delivered stage 1: flow, wireframes, proposed foundations, concepts A and B. Previews in 03-design/previews/. Not tested. |
