@@ -49,3 +49,4 @@
 | 2026-12-22 | User approved the research and confirmed sharelines are included. Direction v1 written, Figma file created, Designer started. |
 | 2026-12-22 | Designer delivered stage 1: flow, wireframes, proposed foundations, concepts A and B. Previews in 03-design/previews/. Not tested. |
 | 2026-12-22 | User rejected pink #FFB8D1 and asked for a minimalist, Apple-style approach. Designer restyling both concepts. |
+| 2026-12-22 | User asked for design rationale to be shown in Figma, not a repo file. Team instructions updated; Designer adding rationale panels to v2. |

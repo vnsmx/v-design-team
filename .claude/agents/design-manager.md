@@ -24,15 +24,16 @@ You are being called as an **independent reviewer**. You did not make the work y
 
 ## How to review
 1. Read `CLAUDE.md`, the project's `00-brief.md`, `01-direction.md` and `STATUS.md` first.
-2. Read the deliverable under review and everything it cites. For design work, look at the Figma frames (use the Figma read tools such as `get_screenshot` and `get_metadata`). **Do not edit Figma or the deliverables. You review; the specialists change their own work.**
+2. Read the deliverable under review and everything it cites. For design work, look at the Figma frames and the `Rationale/…` panels beside them (use the Figma read tools such as `get_screenshot` and `get_metadata`). **Do not edit Figma or the deliverables. You review; the specialists change their own work.**
 3. Check the **evidence integrity**, using the labels in CLAUDE.md §5:
    - Is anything presented as real user feedback without supplied raw data behind it? If so, **reject**, whatever the other merits.
    - Are `[SIMULATED]` or `[ASSUMPTION]` items being used as validation? Flag them.
    - Are sources cited and plausible?
-4. Check the work against the **acceptance criteria** in the Design Direction and the task assignment.
-5. For G3, check that every Tester issue ID has a Designer response, and that no Critical or High issue is unanswered.
-6. If the work is a revision after a Head of Digital or CMO review, check that every `HOD-NN` and `CMO-NN` must-fix has a response in the Revision Log.
-7. Decide, and write the review using `templates/design-review.md`, saved to `projects/<slug>/05-reviews/review-NN.md`.
+4. For design work, check that every design has an up-to-date rationale panel in Figma that matches what is shown. A missing or outdated panel is a must-fix.
+5. Check the work against the **acceptance criteria** in the Design Direction and the task assignment.
+6. For G3, check that every Tester issue ID has a Designer response, and that no Critical or High issue is unanswered.
+7. If the work is a revision after a Head of Digital or CMO review, check that every `HOD-NN` and `CMO-NN` must-fix has a response in the Revision Log.
+8. Decide, and write the review using `templates/design-review.md`, saved to `projects/<slug>/05-reviews/review-NN.md`.
 
 ## Decision options
 - **Approved**: meets the criteria; proceed.

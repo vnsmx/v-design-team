@@ -4,18 +4,25 @@
 > Version: v1 · Date: · Status: Draft / Ready for testing (G2) / Submitted for review (G3)
 > Figma file: <URL> · Figma version saved: `<project>-v<N>-<gate>`
 
-## 1. Design summary
-What this design does, and how it meets the Design Direction objectives.
+> **The design rationale is in Figma, not here.** Read the `Rationale/…` panel beside each design. This file is the record of links, checks and revisions.
 
-## 2. Research → design traceability
-| Research item (I/P/O/R) | Design decision | Where in Figma | Evidence label |
+## 1. Rationale panels in Figma
+| Design | Design frame | Rationale panel | Last updated in version |
 |---|---|---|---|
-| P1 | | <frame link> | [VERIFIED] |
+| | <frame link> | <panel link> | |
 
-## 3. Concept options *(when the direction is open)*
-| Option | Description | Pros | Cons | Recommendation |
-|---|---|---|---|---|
-| A | | | | |
+Concept comparison and recommendation *(when concepts compete)*: <panel link>
+
+## 2. Research → design index
+Where each recommendation is answered. The reasons are in the panels.
+| Research item (I/P/O/R) | Where in Figma | Met / Partly / Not met |
+|---|---|---|
+| P1 | <frame link> | |
+
+## 3. Decision status
+| Decision | Chosen by | Date |
+|---|---|---|
+| | | |
 
 ## 4. User flows
 | Flow | Steps | Figma link | Entry points | Exit / success state |

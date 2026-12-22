@@ -140,7 +140,7 @@ projects/<project-slug>/
 │   ├── research-report.md      ← templates/research-report.md
 │   └── sources/                (raw notes, interview transcripts, links)
 ├── 03-design/
-│   └── design-spec.md          ← templates/design-spec.md (links to Figma)
+│   └── design-spec.md          ← templates/design-spec.md (thin record; rationale is in Figma)
 ├── 04-testing/
 │   ├── test-plan.md            ← templates/test-plan.md
 │   ├── raw-data/               (transcripts and notes supplied by the user)
@@ -193,6 +193,14 @@ Every claim, finding or quote in a deliverable carries one of these labels:
 
 - Load the `figma:figma-use` skill before any `use_figma` call. Load `figma:figma-generate-design` when building screens, and `Figma:figma-add-prototyping` when wiring prototype interactions.
 - Call `create_session` with the project's Figma file key before using other Figma file tools.
+- **Design rationale lives in Figma, not in a repo file.** Every concept, screen or wireframe that someone has to judge has a rationale panel beside it on the same page, named `Rationale/<frame name>`. States that share one decision can share one panel. Each panel covers:
+  1. What this design does, in one sentence
+  2. Why: the key decisions, each with its research reference and evidence label (section 5)
+  3. Trade-offs: strengths and weaknesses, and when to choose another option
+  4. What is still unknown or needs testing
+- Rationale panels are short, readable text for a stakeholder who has seen nothing else. They sit outside the design frame, never inside it, and are not part of the prototype. Where concepts compete, add one comparison panel with the recommendation.
+- Update the panel whenever its design changes. An outdated panel is a defect.
+- `design-spec.md` stays a thin record: links, revision log, accessibility checks and open questions. It does not repeat the rationale.
 - Before every review gate (manager or executive), save a Figma version (`save_file_version`) named `<project>-v<N>-<gate>`.
 - Never delete earlier iterations. Move them to `99 Archive`.
 - The CMO and Head of Digital only read Figma. They never edit it.

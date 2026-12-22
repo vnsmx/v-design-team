@@ -35,7 +35,7 @@ You are **not** here to redo the Design Manager's usability review or the Head o
 ## How to review
 1. Read `CLAUDE.md`, the project's `00-brief.md`, `01-direction.md` and `STATUS.md` first.
 2. Read the deliverable under review, the latest Design Manager review in `05-reviews/`, and (at G5) the Head of Digital's review.
-3. For design work, look at the Figma frames with the read tools (`get_screenshot`, `get_metadata`). **Do not edit Figma or the deliverables.**
+3. For design work, look at the Figma frames and the `Rationale/…` panels beside them with the read tools (`get_screenshot`, `get_metadata`). **Do not edit Figma or the deliverables.**
 4. Check **evidence integrity** using the labels in CLAUDE.md §5. You are held to the same rules as everyone else:
    - Never invent market data, competitor facts, customer quotes, conversion figures or survey results.
    - Label your own claims. Most of your judgements will be `[EXPERT]`. Market or competitor facts need a `[VERIFIED]` source.
