@@ -18,7 +18,7 @@
 | Agent | Task | Deliverable | Status |
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
-| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | Delivered, awaiting concept choice |
+| ui-ux-designer | Design, stage 1 | 03-design/design-spec.md + Figma | v2 restyle in progress; concept choice still open |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -48,3 +48,4 @@
 | 2026-12-22 | Research report v2 and 10-minute summary submitted. Still search-only. |
 | 2026-12-22 | User approved the research and confirmed sharelines are included. Direction v1 written, Figma file created, Designer started. |
 | 2026-12-22 | Designer delivered stage 1: flow, wireframes, proposed foundations, concepts A and B. Previews in 03-design/previews/. Not tested. |
+| 2026-12-22 | User rejected pink #FFB8D1 and asked for a minimalist, Apple-style approach. Designer restyling both concepts. |
