@@ -1,6 +1,6 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Design, stage 2 delivered; user to try the prototype. Testing not started
+**Current phase:** Test planning (G2 passed with conditions)
 **Current design version:** green-mobile-plans-v4-prototype
 **Last updated:** 2026-12-22
 
@@ -9,7 +9,7 @@
 |---|---|---|---|
 | G0 Executive alignment (HoD, CMO) | Deferred: user asked for research first | 2026-12-22 | |
 | G1 Research | Approved with conditions, by the user; no independent review | 2026-12-22 | 05-reviews/review-01.md |
-| G2 Ready to test | Not started | | |
+| G2 Ready to test | Proceed, with conditions DM-04 to DM-06 | 2026-12-22 | 05-reviews/review-02.md |
 | G3 Design review | Not started | | |
 | G4 Digital review (Head of Digital) | Not started | | |
 | G5 Final (CMO + user) | Not started | | |
@@ -19,6 +19,7 @@
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
 | ui-ux-designer | Design, stage 2: Concept B prototype | 03-design/design-spec.md + Figma | v4 delivered |
+| ui-ux-tester | Test planning only | 04-testing/test-plan.md | In progress |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -58,3 +59,4 @@
 | 2026-12-22 | Designer delivered v3: user palette, navy highlight, four suggested greens, corrected headline. Manager checked the full pages and foundations. Not tested with users. |
 | 2026-12-22 | User chose Concept B for prototyping and asked for Concept A to stay viewable. Manager approved the v3 foundations. Designer assigned stage 2. |
 | 2026-12-22 | Designer delivered v4: clickable Concept B prototype, mobile and desktop. Manager confirmed Concept A's full pages are pixel-identical to v3. Manager accepted two behaviours for testing: a new number resets the plan to the lowest price, and a plan with too few lines cannot continue. |
+| 2026-12-22 | User asked for test planning to start. G2: proceed to testing with conditions (review-02.md). Planning only: no recruiting, spending or sessions. |
