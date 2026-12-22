@@ -1,0 +1,12 @@
+# Recordings and photos must never be committed. See README.md.
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.heic

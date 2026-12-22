@@ -1,6 +1,6 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Test planning (G2 passed with conditions)
+**Current phase:** Test plan ready; waiting for the user to agree it
 **Current design version:** green-mobile-plans-v4-prototype
 **Last updated:** 2026-12-22
 
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
 | ui-ux-designer | Design, stage 2: Concept B prototype | 03-design/design-spec.md + Figma | v4 delivered |
-| ui-ux-tester | Test planning only | 04-testing/test-plan.md | In progress |
+| ui-ux-tester | Test planning only | 04-testing/test-plan.md, test-plan-summary.md | v1 delivered |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -30,8 +30,13 @@
 | RS-03: research report refers to insights I13–I16 but they are missing from its insights table | Low | ux-researcher | Open; researcher is not active |
 | DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Fixed in v3: "4 lines. RM139 a month." |
 | DM-04: prototype has not been played in Figma's viewer; wiring checked by script and by reading the links only | Medium | User, or ui-ux-tester | Open |
+| DM-05: how to handle TBC facts in sessions. Tester recommends real tax and contract facts, else show TBC and explain it | Medium | User | Open |
+| DM-06: compare Concepts A and B in round one? Tester recommends B only | Medium | User | Open |
+| G-01 to G-12: design gaps listed in test-plan.md section 4. None blocks round one unless the hands-on check finds G-12 (bottom bar) covering something | Low to medium | ui-ux-designer, not yet assigned | Open |
 
 ## Waiting on user
+- Agree the test plan and the decisions in test-plan.md section 15
+- Confirm total lines are 4, 5 and 6, counting the main line; the test is scored on this
 - Try the prototype on mobile and desktop
 - Confirm the four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2
 - Remaining plan details: limits on "unlimited", 5G, roaming, contract length, device list and prices
@@ -60,3 +65,4 @@
 | 2026-12-22 | User chose Concept B for prototyping and asked for Concept A to stay viewable. Manager approved the v3 foundations. Designer assigned stage 2. |
 | 2026-12-22 | Designer delivered v4: clickable Concept B prototype, mobile and desktop. Manager confirmed Concept A's full pages are pixel-identical to v3. Manager accepted two behaviours for testing: a new number resets the plan to the lowest price, and a plan with too few lines cannot continue. |
 | 2026-12-22 | User asked for test planning to start. G2: proceed to testing with conditions (review-02.md). Planning only: no recruiting, spending or sessions. |
+| 2026-12-22 | Tester delivered test plan v1. Manager read it in full and accepted it for the user's decision. Nothing tested; no participants recruited. |
