@@ -1,0 +1,61 @@
+# Project Brief: Green mobile plans web page
+
+> Source: the user's brief of 2026-12-22, recorded by the Design Manager. Items marked **[GIVEN]** came from the user. Items marked `[ASSUMPTION]` are working assumptions the user has not confirmed. "Not supplied" means exactly that.
+
+## 1. Overview
+- **Project slug:** green-mobile-plans
+- **Product / feature:** Web page that sells mobile plans **[GIVEN]**
+- **Brand:** Green **[GIVEN]**
+- **Platform(s):** Web **[GIVEN]**; responsive and mobile-first `[ASSUMPTION]`
+- **Date:** 2026-12-22
+
+### Plans
+| Plan name **[GIVEN]** | Price **[GIVEN]** | Data, calls, 5G, roaming, device, contract |
+|---|---|---|
+| Green 199 | 199 | Not supplied |
+| Green 169 | 169 | Not supplied |
+| Green 139 | 139 | Not supplied |
+
+The plan name is the same as the price **[GIVEN]**. Currency is RM and billing is monthly **[GIVEN, confirmed 2026-12-22]**.
+
+## 2. Problem statement
+Not supplied. Working version: people need to understand how the three plans differ, pick one with confidence and buy it online `[ASSUMPTION]`.
+
+## 3. Business goals
+- Sell the three plans online **[GIVEN, implied by "selling"]**
+- Priorities (new customers, switchers, upgrades, plan mix): not supplied
+
+## 4. Target users
+Malaysian consumer postpaid customers **[GIVEN, confirmed 2026-12-22]**. Segments within that: not supplied.
+
+## 5. Scope
+- **In scope:** the plan-selling web page
+- **Unclear:** whether checkout, eSIM/number porting and device bundles are included
+
+## 6. Success metrics
+Not supplied; no baselines.
+
+## 7. Constraints
+Not supplied.
+
+## 8. Design system & guidelines
+- **Design system / brand guidelines:** not supplied
+- **Accessibility target:** WCAG 2.2 AA (default)
+
+## 9. Figma
+Not supplied. Not needed for research.
+
+## 10. Existing research & data
+None supplied.
+
+## 11. Access to real users
+Not supplied.
+
+## 12. Known competitors / references
+Not supplied. The researcher will identify them.
+
+## 13. Timeline & milestones
+Not supplied.
+
+## 14. Stakeholders & approvals
+Default chain. The user asked that only the UX Researcher works for now.
