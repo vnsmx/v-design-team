@@ -1,6 +1,6 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Test plan agreed (Day 0); waiting for the hands-on phone check
+**Current phase:** Test preparation: building the round-one test flows in Figma
 **Current design version:** green-mobile-plans-v4-prototype
 **Last updated:** 2026-12-23
 
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
 | ui-ux-designer | Design, stage 2: Concept B prototype | 03-design/design-spec.md + Figma | v4 delivered |
-| ui-ux-tester | Test planning only | 04-testing/test-plan.md, test-plan-summary.md | v1 delivered |
+| ui-ux-tester | Build seven round-one flows on Figma page 05 | Figma + 04-testing/test-plan.md | In progress |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -29,13 +29,12 @@
 | RS-02: plan contents. Sharelines, data, calls and device offers supplied 2026-12-22; sharelines confirmed as included; limits, contract, tax and device details still missing | High | User | Partly resolved |
 | RS-03: research report refers to insights I13–I16 but they are missing from its insights table | Low | ux-researcher | Open; researcher is not active |
 | DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Fixed in v3: "4 lines. RM139 a month." |
-| DM-04: prototype has not been played in Figma's viewer; wiring checked by script and by reading the links only | Medium | User, or ui-ux-tester | Open |
+| DM-04: prototype played in Figma's viewer | Medium | User | Mobile: passed, reported by the user 2026-12-23. Desktop: not yet played; not used in round one |
 | DM-05: how to handle TBC facts in sessions. Tester recommends real tax and contract facts, else show TBC and explain it | Medium | User | Open |
 | DM-06: compare Concepts A and B in round one? Tester recommends B only | Medium | User | Closed: user agreed B only |
 | G-01 to G-12: design gaps listed in test-plan.md section 4. None blocks round one unless the hands-on check finds G-12 (bottom bar) covering something | Low to medium | ui-ux-designer, not yet assigned | Open |
 
 ## Waiting on user
-- Play the prototype on a real phone (DM-04, checklist in test-plan.md section 11). Page 05 flows are built after this
 - Service tax and contract facts, or agree to show TBC and explain it (DM-05)
 - Who recruits, moderates and takes notes; budget and thank-you payment. Recruiting and spending need separate approval
 - Legal or privacy check of consent, storage and deletion, before recruiting
@@ -70,3 +69,4 @@
 | 2026-12-22 | User asked for test planning to start. G2: proceed to testing with conditions (review-02.md). Planning only: no recruiting, spending or sessions. |
 | 2026-12-22 | Tester delivered test plan v1. Manager read it in full and accepted it for the user's decision. Nothing tested; no participants recruited. |
 | 2026-12-23 | User agreed the test plan: 8 people, Concept B only, English. No approval yet to recruit, spend or run sessions. Line totals (A6), tax and contract facts still unanswered. |
+| 2026-12-23 | User reported the phone check passed. Tester assigned to build the seven round-one flows on page 05. |
