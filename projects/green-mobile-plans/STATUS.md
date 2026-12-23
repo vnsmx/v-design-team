@@ -73,3 +73,4 @@
 | 2026-12-23 | User agreed the test plan: 8 people, Concept B only, English. No approval yet to recruit, spend or run sessions. Line totals (A6), tax and contract facts still unanswered. |
 | 2026-12-23 | User reported the phone check passed. Tester assigned to build the seven round-one flows on page 05. |
 | 2026-12-23 | Tester delivered seven test flows on page 05. Manager read the Task 2 flow's links, viewed the page and moderator note, and confirmed Concept A's full pages and the prototype's mobile start screen are pixel-identical to before. Flows not yet played; no sessions run. |
+| 2026-12-23 | Manager built test-workbook.xlsx from test plan v1.1 at the user's request: checklist, tasks, blank score sheets, issues, results and scenarios. No scores entered. |
