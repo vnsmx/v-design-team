@@ -74,3 +74,4 @@
 | 2026-12-23 | User reported the phone check passed. Tester assigned to build the seven round-one flows on page 05. |
 | 2026-12-23 | Tester delivered seven test flows on page 05. Manager read the Task 2 flow's links, viewed the page and moderator note, and confirmed Concept A's full pages and the prototype's mobile start screen are pixel-identical to before. Flows not yet played; no sessions run. |
 | 2026-12-23 | Manager built test-workbook.xlsx from test plan v1.1 at the user's request: checklist, tasks, blank score sheets, issues, results and scenarios. No scores entered. |
+| 2026-12-23 | Manager built a 15-slide project deck for the Head of Digital at the user's request (06-presentation/green-project-deck.pptx). Competitor facts are search-only and marked as unchecked. This is not a G4 review; no results are claimed. |
