@@ -1,7 +1,7 @@
 # Test Plan: Green mobile plans web page
 
-> Owner: UI/UX Tester. Version: v1 · Date: 2026-12-22 · Status: reviewed by the Design Manager; agreed by the user on 2026-12-23
-> Design version under test: `green-mobile-plans-v4-prototype`, Concept B
+> Owner: UI/UX Tester. Version: v1.1 · Date: 2026-12-23 · Status: reviewed by the Design Manager; agreed by the user on 2026-12-23. v1.1 adds the seven test flows and restart steps
+> Design version under test: `green-mobile-plans-v4-prototype`, Concept B. Test flows: `green-mobile-plans-v4-test-flows`
 > New here? Read the [one-page summary](test-plan-summary.md) first. Moderators need sections 5 to 7 and 11.
 
 > **No real participant data exists.** Nobody has been recruited and no session has been run. Targets, participant numbers and priorities below are `[EXPERT]` judgement. Plan facts marked **[GIVEN]** came from the user.
@@ -96,33 +96,33 @@ If someone fits both A and B, place them in A first.
 
 ## 4. Scenario inventory
 
-**Support today** — **Works**: the wiring is there, not yet confirmed by hand (DM-04). **Partly**: the path works but ends at a missing fact. **Static**: drawn, not clickable. **Gap**: nothing drawn, for the Designer or the business. **Code**: Figma cannot do it.
+**Support today** — **Works**: the wiring is there. The user reported the mobile check on page 04 as passed on 2026-12-23. The Tester did not see it. **Partly**: the path works but ends at a missing fact. **Static**: drawn, not clickable. **Gap**: nothing drawn, for the Designer or the business. **Code**: Figma cannot do it.
 
-All scenarios are **planned**; none is prototyped on page `05 Test Scenarios` or tested. Success criteria for round-one scenarios are in section 5. Start frames: [Mobile page][M], [Desktop page][D].
+**Status:** the ten round-one scenarios are **prototyped** on page `05 Test Scenarios`. Links are in the last column. All others are **planned**. None is tested. Success criteria for round-one scenarios are in section 5. Start frames: [Mobile page][M], [Desktop page][D].
 
-| ID | Scenario | Type | User goal | Start frame | Expected path and success | Support | Priority | Round one |
+| ID | Scenario | Type | User goal | Start frame | Expected path and success | Support | Priority | Round one task and status |
 |---|---|---|---|---|---|---|---|---|
-| **SC-01** | Household of five | Happy | One bill for everyone | [Mobile][M] | Tap 5 → Green 169 → Continue | Works | P1 | **T2** |
+| **SC-01** | Household of five | Happy | One bill for everyone | [Mobile][M] | Tap 5 → Green 169 → Continue | Works | P1 | **T2** · prototyped, [open][F2] |
 | SC-02 | Household of four | Happy | Same, lowest price | [Mobile][M] | Tap 4 → Green 139, nothing unused | Works | P1 | |
-| **SC-03** | Household of six | Happy | Same, largest plan | [Mobile][M] | Tap 6 → Green 199 → handover | Works | P1 | **T5** |
+| **SC-03** | Household of six | Happy | Same, largest plan | [Mobile][M] | Tap 6 → Green 199 → handover | Works | P1 | **T5** · prototyped, [open][F5] |
 | SC-04 | Household of two or three | Alternative | Cover a small household | [Mobile][M] | Tap 2 or 3 → Green 139, unused lines shown | Works | P2 | |
-| **SC-05** | First look, top of page only | First-time | Work out what this is | [Mobile][M] | Read, no tapping. Can say what is sold | Works | P1 | **T1** |
-| **SC-06** | Reads and compares before deciding | First-time | See how the plans differ | [Mobile][M] | Scroll, or Compare all three plans. Can explain both differences | Works | P1 | **T3** |
+| **SC-05** | First look, top of page only | First-time | Work out what this is | [Mobile][M] | Read, no tapping. Can say what is sold | Works | P1 | **T1** · prototyped, [open][F1] |
+| **SC-06** | Reads and compares before deciding | First-time | See how the plans differ | [Mobile][M] | Scroll, or Compare all three plans. Can explain both differences | Works | P1 | **T3** · prototyped, [open][F3] |
 | SC-07 | Picks a plan before giving a number | Alternative | Go straight to a plan | [Mobile][M] | Choose a plan → panel shows it and asks for a number | Works | P2 | |
 | SC-08 | Continues without giving a number | Alternative | Skip the question | [Mobile][M] | SC-07 → Continue → handover says "Not chosen" | Works | P2 | |
 | SC-09 | One person, one line | Edge | Find out if it is worth it | [Mobile][M] | Tap 1 → told plainly there is no one-line plan | Works | P2 | |
-| **SC-10** | Starts from the phone they want | Alternative | New phone at a fair cost | [Mobile][M] | Menu or scroll → Devices. Sees the pattern, no models or prices | Partly | P1 | **T6-B** |
-| **SC-11** | Takes a larger plan than needed | Alternative | Better phone offers | [Mobile][M] | 5 → Green 199 → one unused line shown | Works | P1 | **T4** |
+| **SC-10** | Starts from the phone they want | Alternative | New phone at a fair cost | [Mobile][M] | Menu or scroll → Devices. Sees the pattern, no models or prices | Partly | P1 | **T6-B** · prototyped, [open][F6B] |
+| **SC-11** | Takes a larger plan than needed | Alternative | Better phone offers | [Mobile][M] | 5 → Green 199 → one unused line shown | Works | P1 | **T4** · prototyped, [open][F4] |
 | SC-12 | Goes back to the smaller plan | Error and recovery | Undo a step up | [Mobile][M] | SC-11 → Go back to Green 169 | Works | P2 | |
-| **SC-13** | Moving from another provider | First-time | Keep the same number | [Mobile][M] | Link or menu → Questions → answer is a placeholder | Partly | P1 | **T6-A** |
+| **SC-13** | Moving from another provider | First-time | Keep the same number | [Mobile][M] | Link or menu → Questions → answer is a placeholder | Partly | P1 | **T6-A** · prototyped, [open][F6A] |
 | SC-14 | Wants the lowest price only | Alternative | Pay least | [Mobile][M] | Headline or plan list → Green 139 | Works | P3 | |
 | SC-15 | Wants to ask family before deciding | Alternative | Send or save the choice | — | No way to save or share | Gap | P2 | |
 | SC-16 | Same main path on a large screen | Happy | As SC-01 | [Desktop][D] | Tap 5 → Green 169 → handover | Works | P2 | |
 | SC-17 | Gets around by the menu | Alternative | Jump to a section | [Mobile][M] | Open menu → section | Works | P3 | |
-| **SC-18** | Number changes after picking a plan by hand | Error and recovery | Correct the household | [Mobile][M] | 5, Green 199, then 4 → resets to Green 139 | Works | P1 | **T4** |
-| **SC-19** | Picks a plan that is too small | Error and recovery | Keep the cost down | [Mobile][M] | 6, then Green 139 → "2 lines short" → Switch to Green 199 | Works | P1 | **T5** |
+| **SC-18** | Number changes after picking a plan by hand | Error and recovery | Correct the household | [Mobile][M] | 5, Green 199, then 4 → resets to Green 139 | Works | P1 | **T4** · prototyped, [open][F4] |
+| **SC-19** | Picks a plan that is too small | Error and recovery | Keep the cost down | [Mobile][M] | 6, then Green 139 → "2 lines short" → Switch to Green 199 | Works | P1 | **T5** · prototyped, [open][F5] |
 | SC-20 | Too-small plan, using the bottom bar | Error and recovery | Continue anyway | [Mobile][M] | Bar shows the plan without Continue | Works, bar timing unsure | P2 | |
-| **SC-21** | Forgets to count themselves | Error and recovery | Cover everyone | [Mobile][M] | Picks 4 → notices → 5 | Works | P1 | **T2**, if it happens |
+| **SC-21** | Forgets to count themselves | Error and recovery | Cover everyone | [Mobile][M] | Picks 4 → notices → 5 | Works | P1 | **T2**, if it happens · prototyped, [open][F2] |
 | SC-22 | Changes their mind at the last step | Error and recovery | Edit the choice | [Handover][H] | Change lines or plan → choice is kept | Works | P2 | |
 | SC-23 | Slow connection, plan loading | Error and recovery | Know it is working | [Loading][ML] | Message shown, choice repeated | Static | P2 | |
 | SC-24 | Plan fails to load | Error and recovery | Try again | [Error][ME] | Try again, or compare plans | Static | P2 | |
@@ -151,7 +151,7 @@ All scenarios are **planned**; none is prototyped on page `05 Test Scenarios` or
 | SC-47 | Limited hand movement, or voice control | Accessibility | Hit the right target | [Mobile][M] | Targets large enough; spoken names match labels | Partly / Code | P2 | |
 | SC-48 | Reduced motion switched on | Accessibility | Avoid movement | — | No animated scroll | Code | P3 | |
 
-**Coverage:** 48 scenarios · 0 prototyped on page 05 · 0 tested. Round one tests **10** as tasks: SC-01, 03, 05, 06, 10, 11, 13, 18, 19 and 21. SC-42 is covered by who we invite, and SC-30 by listening. Out of scope: business accounts and prepaid.
+**Coverage:** 48 scenarios · **10 prototyped** in 7 flows on page 05 · 38 planned · 0 tested. Round one tests **10** as tasks: SC-01, 03, 05, 06, 10, 11, 13, 18, 19 and 21. SC-42 is covered by who we invite, and SC-30 by listening. Out of scope: business accounts and prepaid.
 
 ### Gaps for the Designer
 Not blocking round one unless marked. Nothing here has been designed by the Tester.
@@ -159,7 +159,7 @@ Not blocking round one unless marked. Nothing here has been designed by the Test
 | ID | Gap | Scenario | Needs first |
 |---|---|---|---|
 | G-01 | What a household of seven or more is offered | SC-29 | Business answer |
-| G-02 | Loading and error frames are not wired. The two match frames also use older help text under the number question: they lack "You get one main line. The rest are sharelines…" | SC-23 to 25 | — |
+| G-02 | Loading and error frames are not wired. *Correction: v1 said two of them use older help text. They do not. The page itself shortens that text once a number is chosen, see G-13* | SC-23 to 25 | — |
 | G-03 | The Devices section has no link or button to a plan. Someone who starts there must scroll away to act `[EXPERT]` | SC-10 | — |
 | G-04 | Return visits: is the choice remembered? | SC-36 | User decision |
 | G-05 | Arriving from an advert for one plan | SC-37 | User decision |
@@ -170,27 +170,40 @@ Not blocking round one unless marked. Nothing here has been designed by the Test
 | G-10 | Small phones, landscape and tablet | SC-41 | — |
 | G-11 | Existing Green customers | SC-38 | Scope decision |
 | G-12 | Bottom bar can appear at the wrong moment (known Figma limit). **Fix before sessions if the hands-on check finds it covers something** | SC-20 | DM-04 check |
+| G-13 | The words that explain "main line" and "sharelines" disappear from under the question once a number is chosen. The panel then uses both words without explaining them. Watch for it in T2 `[EXPERT]` | SC-01, 21 | Session findings |
 
-### Flows to build on `05 Test Scenarios`, after the plan is agreed
-Page 05 is empty now. Each flow would be a copy of the mobile page and its handover, with its own starting point. The originals stay untouched.
+### Test flows on `05 Test Scenarios`
+Built on 2026-12-23. **Nobody has played these seven copies in Figma's viewer, and nothing has been tested with anyone.**
 
-| Build | Flow name | Starts from | Used in |
+| Task | Flow name in Figma | Scenarios | Open |
 |---|---|---|---|
-| 1 | `SC-05 First look` | Page, nothing chosen | T1 |
-| 2 | `SC-01 Household of five`, also covers SC-21 | Page, nothing chosen | T2 |
-| 3 | `SC-06 Compare before deciding` | Page, nothing chosen | T3 |
-| 4 | `SC-11 and SC-18 Larger plan, then a new number` | Page, nothing chosen; the participant sets it up | T4 |
-| 5 | `SC-03 and SC-19 Household of six, plan too small` | Page, nothing chosen | T5 |
-| 6 | `SC-13 Keeping a number` | Page, nothing chosen | T6-A |
-| 7 | `SC-10 Starting from a phone` | Page, nothing chosen | T6-B |
+| T1 First look | `SC-05 Task 1` | SC-05 | [Task 1][F1] |
+| T2 Household of five | `SC-01 Task 2` | SC-01, 21 | [Task 2][F2] |
+| T3 Explain it to a friend | `SC-06 Task 3` | SC-06 | [Task 3][F3] |
+| T4 Change of mind | `SC-11 Task 4` | SC-11, 18 | [Task 4][F4] |
+| T5 Six people, tight budget | `SC-03 Task 5` | SC-03, 19 | [Task 5][F5] |
+| T6-A Keep my number | `SC-13 Task 6A` | SC-13 | [Task 6A][F6A] |
+| T6-B A new phone | `SC-10 Task 6B` | SC-10 | [Task 6B][F6B] |
 
-- **Later batch:** SC-02, 04, 07, 08, 09, 12, 14, 16, 17, 20, 22 and 28. Then SC-23 to 25 once G-02 is answered. Partly supported ones, SC-31, 32, 34 and 39, wait for facts.
-- **Risk:** copies go out of date if the design changes, and they may share the prototype's stored choices. Build them only after the hands-on check, and test each one.
-- **Fallback:** every round-one task already has a path on the Designer's own [mobile prototype][PM], restarted between tasks. Page 05 is tidier, but sessions do not depend on it.
+- **Names changed from v1.** Names such as "Household of five" gave the answer away, and a participant might see them.
+- **What is separate:** each flow has its own page, last screen, working parts and stored choices. A choice in one flow cannot reach another.
+- **What is not:** a flow keeps its own choices until it is reloaded or restarted. Always start fresh, as below.
+- **Checked from the stored actions, not by playing:** all 303 interactions in each flow have a valid target. Every move between screens, every scroll and every stored choice stays in the same flow. Hover and pressed looks still come from the shared buttons on pages 03 and 04, and never leave the screen. The main path and main alternatives for each task lead where section 5 says.
+- **If the design changes,** the copies do not fully update. Rebuild them.
+- **Moderator note:** the [panel beside the flows][NOTE] repeats the flow list and restart steps.
+- **Fallback:** the Designer's [mobile prototype][PM]. All tasks work there, but its choices carry over, so restart it between tasks.
+- **Later batch:** SC-02, 04, 07, 08, 09, 12, 14, 16, 17, 20, 22 and 28. Then SC-23 to 25 once G-02 is answered. SC-31, 32, 34 and 39 wait for facts.
+
+### How to start each task fresh
+1. Open **that task's own link** on the test phone. If it is already open, reload it.
+2. Check the start: the page is at the top, **no number is chosen**, and "Compare all three plans" shows under the question.
+3. Hand over the phone. If you can see an earlier choice, reload again.
+
+Do this for **every task and every participant**. Do not use Figma's own list of flows to move on, because participants may see it.
 
 ## 5. Tasks and measures
 
-Every task starts from a **fresh restart** of the mobile prototype. "Path" is the shortest route. Other routes to the same result also count.
+Every task starts **fresh, from its own flow** (section 4). Links to the mobile page below show the original frame. "Path" is the shortest route. Other routes to the same result also count.
 
 | Task | Tests | Scenario | Prototype path | Success definition |
 |---|---|---|---|---|
@@ -235,10 +248,10 @@ No SUS or other long questionnaire: with eight people the score would look more 
 - Do not say, before they do: *line, main line, shareline, need, match, switch, compare, device, included, tax*, or any company's name. Never name a competitor, even if asked.
 - No praise for right answers. Say "Thank you" either way.
 - Stuck for about a minute? Ask "What are you looking for?" Still stuck? Give the hint in the task and score **2**. Then move on.
-- If the prototype breaks: "That is our test version, not you." Restart it, write `PROTO`, carry on.
+- If the prototype breaks: "That is our test version, not you." Reload that task's link, write `PROTO`, carry on. If it breaks again, use the fallback prototype.
 - Running late? Drop T6 first, then the last two wrap-up questions. **Never drop T2 or T5.**
 
-**Before each session:** restart the prototype at the top of the [mobile page][PM]. Turn off Figma's flashing hints for clickable areas, because they give away answers. Turn off phone notifications.
+**Before each session:** open the five links this participant needs, plus their T6 link, and check each start. "Open" below means follow [How to start each task fresh](#how-to-start-each-task-fresh). Turn off Figma's flashing hints for clickable areas, because they give away answers. Turn off phone notifications.
 
 ### 6.1 Welcome and consent (0–5 min)
 > "Hello, I'm ___. Thank you for coming. This will take 60 minutes.
@@ -270,7 +283,7 @@ Go through the approved consent form. Then ask each one separately:
 Listen for what they mention first: people, price, phone or signal. Do not ask them to count.
 
 ### 6.3 T1: First look (9–14 min)
-Hand over the phone.
+**Open [Task 1][F1].** Hand over the phone.
 > "Please look at this screen, without scrolling or tapping yet. Tell me what you see."
 
 Give about 20 seconds of quiet, then:
@@ -281,7 +294,7 @@ Give about 20 seconds of quiet, then:
 **Listen for:** RM139 with six; leaves, nature, recycling; any other company they name. If they raise one, ask "What gave you that idea?"
 
 ### 6.4 T2: Household of five (14–23 min)
-**Restart.** Read, then hand over the card.
+**Open [Task 2][F2].** Read, then hand over the card.
 > "Imagine this. You live with your partner, your two children and your mother. Everyone at home uses their own phone. You want everyone on one monthly bill, and you want to pay as little as you can. Use this page to find what you would go for. Stop when you have decided, before you go any further, and tell me."
 
 Do not say "five", and do not repeat who is at home. If asked "Including me?", say "What do you think?" and note it.
@@ -304,7 +317,7 @@ Then the ease question (6.9).
 If they picked 4: score (a) as wrong, finish the questions, then say "Please check that everyone at home has a phone on this," and watch the recovery. Score (b) as 2 if that led to the right plan.
 
 ### 6.5 T3: Explain it to a friend (23–29 min)
-**Restart.**
+**Open [Task 3][F3].**
 > "A friend asks you what this company sells, and how the choices differ. Use the page however you like until you could explain it. Tell me when you're ready."
 
 Allow up to 3 minutes. Then:
@@ -317,7 +330,7 @@ Then the ease question.
 **Hint if they stay at the top:** "Is there more on the page?" This does not count as help.
 
 ### 6.6 T4: Change of mind (29–36 min)
-**Restart.**
+**Open [Task 4][F4].**
 > "It is the same household as before: you, your partner, two children and your mother. This time you would like the one that costs RM199. Please set that up, but don't go any further."
 
 This is only set-up and is not scored. Help if needed. The screen should show Green 199 with 5 chosen. Then point to the row of small pictures:
@@ -337,7 +350,7 @@ Then the ease question, about changing the page to fit.
 **Hint if they cannot see where to change it:** "Where did you tell the page about your home?"
 
 ### 6.7 T5: Six people, tight budget (36–45 min)
-**Restart.** Hand over the card.
+**Open [Task 5][F5].** Hand over the card.
 > "There are now six of you who want to be on one bill. You were hoping to pay no more than RM139 a month. See what this page can do for you."
 
 If they pick 6 and stop at Green 199 without trying the lower price: > "You were hoping for RM139. Show me what happens if you go for that one."
@@ -360,14 +373,14 @@ Then the ease question, about finding something for six people.
 **Hint:** "What does the button say?"
 
 ### 6.8 T6: One short task (45–50 min)
-**Restart. Do one only.**
+**Do one only.**
 
-**Segment A**
+**Segment A. Open [Task 6A][F6A].**
 > "You are with another company today. Your friends, your bank and your children's school all reach you on the number you have now, and you want that to stay the same. See what this page says about it."
 
 > "Where did you expect to find that?" · "What would you want it to tell you?"
 
-**Segment B**
+**Segment B. Open [Task 6B][F6B].**
 > "Your phone is getting old and you would like a new one along with this. Find out what the page can tell you about that."
 
 > "Which one would you look at, and why?" · "What else would you want to know?"
@@ -481,23 +494,33 @@ Not part of round one. **It needs a live coded page, real traffic, working analy
 Every line needs a yes. The sessions do not start on "nearly".
 
 **Approvals (user)**
-- [ ] Plan and targets agreed
+- [x] Plan and targets agreed (user, 2026-12-23)
 - [ ] Recruiting, thank-you payment and any hire approved
 - [ ] Consent form and data handling checked by their legal or privacy contact
-- [ ] TBC facts supplied, or option 2 agreed
+- [ ] TBC facts supplied, or option 2 agreed. *Still unanswered on 2026-12-23. TBC stays visible*
 
-**Prototype played by hand in Figma's viewer (DM-04).** Use the actual test phone for mobile, and a computer for the [desktop prototype][PD].
-- [ ] Mobile: opens at the top, fits the screen, scrolls to the footer
-- [ ] Every number, 1 to 6, shows the right plan: 1 to 4 Green 139, 5 Green 169, 6 Green 199
-- [ ] 5 → Green 199 shows one dashed shape. Then 4 → Green 139
-- [ ] 6 → Green 139 shows "2 lines short" and "Switch to Green 199". Tapping it works
-- [ ] Continue opens the handover with the same plan, price and number. Going back keeps them
-- [ ] Links, menu and all six questions work. "Moving from another provider?" lands on Questions
-- [ ] Bottom bar: note when it appears, that it covers nothing, and that it has no Continue on a too-small plan
+**Prototype played by hand in Figma's viewer (DM-04).** Use the actual test phone for mobile.
+
+*Ticks marked (U): the user reported the mobile check as passed on 2026-12-23, for the page 04 prototype. No item-by-item notes were supplied and the Tester did not see it.*
+- [x] (U) Mobile: opens at the top, fits the screen, scrolls to the footer
+- [x] (U) Every number, 1 to 6, shows the right plan: 1 to 4 Green 139, 5 Green 169, 6 Green 199
+- [x] (U) 5 → Green 199 shows one dashed shape. Then 4 → Green 139
+- [x] (U) 6 → Green 139 shows "2 lines short" and "Switch to Green 199". Tapping it works
+- [x] (U) Continue opens the handover with the same plan, price and number. Going back keeps them
+- [x] (U) Links, menu and all six questions work. "Moving from another provider?" lands on Questions
+- [x] (U) Bottom bar: note when it appears, that it covers nothing, and that it has no Continue on a too-small plan
 - [ ] Restart clears every choice. Agree the quickest way to do it on that phone
 - [ ] Flashing hints and Figma's own controls are off
-- [ ] Desktop: the same number, plan and handover checks
-- [ ] Each page 05 flow works on its own, if built
+- [ ] Desktop: the same checks on the [desktop prototype][PD]. *Not played. Not needed for round one*
+- [ ] **Each page 05 flow, on the test phone.** Built and checked from stored actions, **not played**:
+  - [ ] All seven links open on the test phone, at the top, with no number chosen
+  - [ ] Task 2: 5 → Green 169 → Continue → Change lines or plan. The choice is kept
+  - [ ] Task 4: 5 → Green 199 → 4 → Green 139
+  - [ ] Task 5: 6 → Green 139 → Switch to Green 199 → Continue
+  - [ ] Tasks 3, 6A and 6B: links and menu scroll to the right section
+  - [ ] Make a choice in Task 2, then open Task 3. Nothing is chosen
+  - [ ] Reload Task 2. The choice is gone
+  - [ ] Bottom bar covers nothing
 - [ ] Faults logged and given to the Designer. Anything that breaks a round-one path is fixed first
 
 **Session**
@@ -539,7 +562,7 @@ Working days, counted from the day the user agrees the plan (Day 0). These are e
 | 1 | Play the prototype by hand; log faults | User or their tester; the Tester supplies the checklist |
 | 1–3 | Supply tax and contract facts, or confirm option 2. Legal check of consent | User |
 | 2–4 | Fix faults; add facts | Designer, assigned by the manager |
-| 4–5 | Build and check page 05 flows; freeze the version | Tester |
+| 4–5 | Build page 05 flows. **Built 2026-12-23.** Still to do: play them on the test phone, then freeze the version | Tester built; user or their tester plays |
 | 4–9 | Recruit 8 plus 2 reserves, once consent is cleared | User or recruiter |
 | 8 | Pilot | Moderator, note-taker |
 | 9 | Fix script or faults | Tester, Designer |
@@ -575,10 +598,10 @@ Day 10 mixes both segments: 3 from A and 1 from B. Day 11 has 2 from A and 2 fro
 | 5 | Can you supply tax and contract facts by Day 3? (DM-05) | Yes if possible. If not, leave TBC visible and explain it |
 | 6 | Compare Concepts A and B now? (DM-06) | No. Test B alone |
 | 7 | English only for round one? | Yes, stated as a limit. Plan a Bahasa Malaysia round |
-| 8 | Who will play the prototype by hand first? (DM-04) | Someone on your side with the test phone, using section 11 |
+| 8 | Who will play the prototype by hand first? (DM-04) | Someone on your side with the test phone, using section 11. **Page 04 reported passed 2026-12-23. The seven copies still need playing** |
 | 9 | Who checks consent and privacy, and how long is data kept? | Your legal or privacy contact, before recruiting |
 | 10 | Is the assumption that total lines = 1 main line + sharelines right? (A6) | Confirm before sessions. T2 is scored on it |
-| 11 | May the Tester build the seven page 05 flows once this is agreed? | Yes, after the hands-on check |
+| 11 | May the Tester build the seven page 05 flows once this is agreed? | **Agreed and built 2026-12-23** |
 
 Not needed for round one, but they block later scenarios: what seven or more lines get, whether return visits remember a choice, whether adverts land on one plan, and whether existing customers are in scope.
 
@@ -591,3 +614,11 @@ Not needed for round one, but they block later scenarios: what seven or more lin
 [HE]: https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=42-1305
 [PM]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A4&scaling=contain&node-id=38-1588&starting-point-node-id=38%3A1588
 [PD]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A4&scaling=contain&node-id=38-1590&starting-point-node-id=38%3A1590
+[F1]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=57-14&starting-point-node-id=57%3A14
+[F2]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-1897&starting-point-node-id=60%3A1897
+[F3]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-3215&starting-point-node-id=60%3A3215
+[F4]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-4533&starting-point-node-id=60%3A4533
+[F5]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-5851&starting-point-node-id=60%3A5851
+[F6A]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-7169&starting-point-node-id=60%3A7169
+[F6B]: https://www.figma.com/proto/Zxcn8Z2brO9GSNQ7PZ8CPF/?page-id=2%3A5&scaling=contain&node-id=60-8487&starting-point-node-id=60%3A8487
+[NOTE]: https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=60-9856

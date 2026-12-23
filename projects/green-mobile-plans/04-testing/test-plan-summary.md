@@ -37,7 +37,7 @@ We also check what happens when someone changes their mind or picks a plan that 
 ## What we need you to supply
 1. **Tax and contract facts:** is service tax in the price? How long is the contract, what does leaving cost, and is anything paid upfront? If these are not ready, people will see "TBC" and we will explain it. We will not make figures up, but we then cannot test whether people understand the tax.
 2. **One confirmation:** Green 139, 169 and 199 give 4, 5 and 6 lines in total, counting the main line. Is that right?
-3. **A hands-on try of the prototype** on a real phone, using our checklist. Nobody has done this yet.
+3. **A hands-on try of the prototype** on a real phone, using our checklist. You reported this passed on 2026-12-23. The seven test copies built since then need the same quick try.
 4. **A check by your legal or privacy contact** of the consent form and how recordings are kept.
 
 ## What happens next

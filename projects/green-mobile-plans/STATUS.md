@@ -1,7 +1,7 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Test preparation: building the round-one test flows in Figma
-**Current design version:** green-mobile-plans-v4-prototype
+**Current phase:** Test flows built; waiting for facts, people and approvals before sessions
+**Current design version:** green-mobile-plans-v4-prototype (test copies: green-mobile-plans-v4-test-flows)
 **Last updated:** 2026-12-23
 
 ## Gates
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | ux-researcher | Research RQ1–RQ7 | 02-research/research-report.md | Done |
 | ui-ux-designer | Design, stage 2: Concept B prototype | 03-design/design-spec.md + Figma | v4 delivered |
-| ui-ux-tester | Build seven round-one flows on Figma page 05 | Figma + 04-testing/test-plan.md | In progress |
+| ui-ux-tester | Build seven round-one flows on Figma page 05 | Figma + 04-testing/test-plan.md | v1.1 delivered |
 | All other roles | On hold by user instruction | | On hold |
 
 ## Open issues
@@ -33,8 +33,10 @@
 | DM-05: how to handle TBC facts in sessions. Tester recommends real tax and contract facts, else show TBC and explain it | Medium | User | Open |
 | DM-06: compare Concepts A and B in round one? Tester recommends B only | Medium | User | Closed: user agreed B only |
 | G-01 to G-12: design gaps listed in test-plan.md section 4. None blocks round one unless the hands-on check finds G-12 (bottom bar) covering something | Low to medium | ui-ux-designer, not yet assigned | Open |
+| G-13: the words explaining "main line" and "sharelines" disappear once a number is chosen | Low | ui-ux-designer, after sessions | Watch in Task 2 |
 
 ## Waiting on user
+- Play the seven test copies on the test phone (checklist in test-plan.md section 11)
 - Service tax and contract facts, or agree to show TBC and explain it (DM-05)
 - Who recruits, moderates and takes notes; budget and thank-you payment. Recruiting and spending need separate approval
 - Legal or privacy check of consent, storage and deletion, before recruiting
@@ -70,3 +72,4 @@
 | 2026-12-22 | Tester delivered test plan v1. Manager read it in full and accepted it for the user's decision. Nothing tested; no participants recruited. |
 | 2026-12-23 | User agreed the test plan: 8 people, Concept B only, English. No approval yet to recruit, spend or run sessions. Line totals (A6), tax and contract facts still unanswered. |
 | 2026-12-23 | User reported the phone check passed. Tester assigned to build the seven round-one flows on page 05. |
+| 2026-12-23 | Tester delivered seven test flows on page 05. Manager read the Task 2 flow's links, viewed the page and moderator note, and confirmed Concept A's full pages and the prototype's mobile start screen are pixel-identical to before. Flows not yet played; no sessions run. |
