@@ -1,7 +1,7 @@
 # Test plan in one page
 
 > For: the user · 2026-12-22 · Details: [full test plan](test-plan.md)
-> **Nobody has been tested yet.** This is a plan only. Nothing starts until you agree.
+> **Nobody has been tested yet.** You agreed this plan on 2026-12-23. Recruiting and spending still need your separate approval.
 
 ## What we want to find out
 Can someone who looks after their family's phones use this page, without help, to work out **what they get, what they pay and which plan fits?**

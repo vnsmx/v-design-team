@@ -1,12 +1,12 @@
 # Test Plan: Green mobile plans web page
 
-> Owner: UI/UX Tester. Version: v1 · Date: 2026-12-22 · Status: for the Design Manager's review, then the user's agreement
+> Owner: UI/UX Tester. Version: v1 · Date: 2026-12-22 · Status: reviewed by the Design Manager; agreed by the user on 2026-12-23
 > Design version under test: `green-mobile-plans-v4-prototype`, Concept B
 > New here? Read the [one-page summary](test-plan-summary.md) first. Moderators need sections 5 to 7 and 11.
 
 > **No real participant data exists.** Nobody has been recruited and no session has been run. Targets, participant numbers and priorities below are `[EXPERT]` judgement. Plan facts marked **[GIVEN]** came from the user.
 >
-> **Approval so far covers planning only.** Recruiting, spending and running sessions each need the user's agreement.
+> **The user's agreement covers this plan only.** Recruiting, spending and running sessions each need the user's agreement.
 
 **IDs.** `SC1`–`SC6` (no hyphen) are the success criteria in `01-direction.md`. `SC-01` onwards (hyphen) are test scenarios. `DA` numbers are design assumptions, `A` numbers are direction assumptions, `H` numbers are this plan's hypotheses, `T` numbers are tasks.
 

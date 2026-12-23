@@ -1,8 +1,8 @@
 # Status: Green mobile plans web page
 
-**Current phase:** Test plan ready; waiting for the user to agree it
+**Current phase:** Test plan agreed (Day 0); waiting for the hands-on phone check
 **Current design version:** green-mobile-plans-v4-prototype
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-23
 
 ## Gates
 | Gate | Status | Date | Review file |
@@ -31,11 +31,14 @@
 | DM-03: headline "One plan. 4 to 6 lines." beside "From RM139" could suggest RM139 covers 6 lines; it covers 4 | Medium | ui-ux-designer | Fixed in v3: "4 lines. RM139 a month." |
 | DM-04: prototype has not been played in Figma's viewer; wiring checked by script and by reading the links only | Medium | User, or ui-ux-tester | Open |
 | DM-05: how to handle TBC facts in sessions. Tester recommends real tax and contract facts, else show TBC and explain it | Medium | User | Open |
-| DM-06: compare Concepts A and B in round one? Tester recommends B only | Medium | User | Open |
+| DM-06: compare Concepts A and B in round one? Tester recommends B only | Medium | User | Closed: user agreed B only |
 | G-01 to G-12: design gaps listed in test-plan.md section 4. None blocks round one unless the hands-on check finds G-12 (bottom bar) covering something | Low to medium | ui-ux-designer, not yet assigned | Open |
 
 ## Waiting on user
-- Agree the test plan and the decisions in test-plan.md section 15
+- Play the prototype on a real phone (DM-04, checklist in test-plan.md section 11). Page 05 flows are built after this
+- Service tax and contract facts, or agree to show TBC and explain it (DM-05)
+- Who recruits, moderates and takes notes; budget and thank-you payment. Recruiting and spending need separate approval
+- Legal or privacy check of consent, storage and deletion, before recruiting
 - Confirm total lines are 4, 5 and 6, counting the main line; the test is scored on this
 - Try the prototype on mobile and desktop
 - Confirm the four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2
@@ -66,3 +69,4 @@
 | 2026-12-22 | Designer delivered v4: clickable Concept B prototype, mobile and desktop. Manager confirmed Concept A's full pages are pixel-identical to v3. Manager accepted two behaviours for testing: a new number resets the plan to the lowest price, and a plan with too few lines cannot continue. |
 | 2026-12-22 | User asked for test planning to start. G2: proceed to testing with conditions (review-02.md). Planning only: no recruiting, spending or sessions. |
 | 2026-12-22 | Tester delivered test plan v1. Manager read it in full and accepted it for the user's decision. Nothing tested; no participants recruited. |
+| 2026-12-23 | User agreed the test plan: 8 people, Concept B only, English. No approval yet to recruit, spend or run sessions. Line totals (A6), tax and contract facts still unanswered. |
