@@ -40,7 +40,6 @@
 - Service tax and contract facts, or agree to show TBC and explain it (DM-05)
 - Who recruits, moderates and takes notes; budget and thank-you payment. Recruiting and spending need separate approval
 - Legal or privacy check of consent, storage and deletion, before recruiting
-- Confirm total lines are 4, 5 and 6, counting the main line; the test is scored on this
 - Try the prototype on mobile and desktop
 - Confirm the four suggested greens: #163F46, #4F8068, #8DB596, #F3F8F2
 - Remaining plan details: limits on "unlimited", 5G, roaming, contract length, device list and prices
@@ -75,3 +74,4 @@
 | 2026-12-23 | Tester delivered seven test flows on page 05. Manager read the Task 2 flow's links, viewed the page and moderator note, and confirmed Concept A's full pages and the prototype's mobile start screen are pixel-identical to before. Flows not yet played; no sessions run. |
 | 2026-12-23 | Manager built test-workbook.xlsx from test plan v1.1 at the user's request: checklist, tasks, blank score sheets, issues, results and scenarios. No scores entered. |
 | 2026-12-23 | Manager built a 15-slide project deck for the Head of Digital at the user's request (06-presentation/green-project-deck.pptx). Competitor facts are search-only and marked as unchecked. This is not a G4 review; no results are claimed. |
+| 2026-12-23 | User confirmed line totals (A6): Green 139, 169 and 199 give 4, 5 and 6 lines, counting the main line. Deck, workbook checklist and records updated. |

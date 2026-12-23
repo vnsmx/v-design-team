@@ -39,7 +39,7 @@ Targets are starting points `[EXPERT]`, to be confirmed with the user before tes
 | A3 | Price-based names help people choose | Doubtful; add descriptions |
 | A4 | Three side by side is the right comparison | Wide screens only; stack on phones |
 | A5 | People will complete the purchase online | Unknown; test |
-| A6 | Total lines = 1 main + sharelines (4 / 5 / 6) | Follows the example the user accepted; confirm wording before launch |
+| A6 | Total lines = 1 main + sharelines (4 / 5 / 6) | Confirmed by the user on 2026-12-23 |
 | A7 | The page ends by handing over to sign-up; sign-up itself is out of scope | `[ASSUMPTION]`, user to confirm |
 
 ## 6. Research

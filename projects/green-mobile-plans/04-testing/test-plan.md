@@ -600,7 +600,7 @@ Day 10 mixes both segments: 3 from A and 1 from B. Day 11 has 2 from A and 2 fro
 | 7 | English only for round one? | Yes, stated as a limit. Plan a Bahasa Malaysia round |
 | 8 | Who will play the prototype by hand first? (DM-04) | Someone on your side with the test phone, using section 11. **Page 04 reported passed 2026-12-23. The seven copies still need playing** |
 | 9 | Who checks consent and privacy, and how long is data kept? | Your legal or privacy contact, before recruiting |
-| 10 | Is the assumption that total lines = 1 main line + sharelines right? (A6) | Confirm before sessions. T2 is scored on it |
+| 10 | Is the assumption that total lines = 1 main line + sharelines right? (A6) | **Yes. Confirmed by the user on 2026-12-23.** T2 is scored on it |
 | 11 | May the Tester build the seven page 05 flows once this is agreed? | **Agreed and built 2026-12-23** |
 
 Not needed for round one, but they block later scenarios: what seven or more lines get, whether return visits remember a choice, whether adverts land on one plan, and whether existing customers are in scope.

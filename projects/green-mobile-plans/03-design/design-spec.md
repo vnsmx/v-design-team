@@ -177,7 +177,7 @@ Ratios are calculated with the WCAG formula. Minimums: 4.5:1 for normal text, 3:
 |---|---|---|---|
 | DA1 | People start from the number of lines, not price or phone | [B, before a choice](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1735) | Compare A and B with the same household tasks |
 | DA2 | People count themselves when asked how many lines they need | [B, before a choice](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1735) | Give a household and see which number they pick |
-| DA3 | Total lines = 1 main line + sharelines (A6) | All | Confirm with the business, then test understanding |
+| DA3 | Total lines = 1 main line + sharelines (A6) | All | Confirmed by the user on 2026-12-23. Still test understanding |
 | DA4 | "Shareline" is explained clearly and accurately | [A mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-828) | Ask people to explain it in their own words |
 | DA5 | "The lowest price that covers 5 lines" feels helpful, not pushy | [B mobile](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-1596) | Ask why this plan was shown |
 | DA6 | Cost per line is not mistaken for an extra charge | [A selected](https://www.figma.com/design/Zxcn8Z2brO9GSNQ7PZ8CPF/?node-id=14-948) | Ask for the total monthly bill |
